@@ -1,0 +1,25 @@
+{
+  "moduleId": "operator-notes",
+  "moduleName": "Notatki operatora HUD",
+  "enabled": true,
+  "intro": "Lokalne notatki operatora do odcinków, postaci i haseł kanonu. Notatki zapisują się w tej przeglądarce i można je wyeksportować jako JSON.",
+  "storage": {
+    "v07Mode": "localStorage",
+    "localStorageKey": "kontinuum-hud-operator-notes",
+    "exportFormat": "json"
+  },
+  "scopes": [
+    { "id": "episode", "label": "Odcinek" },
+    { "id": "character", "label": "Postać" },
+    { "id": "canon", "label": "Kanon" },
+    { "id": "general", "label": "Ogólne" }
+  ],
+  "categories": [
+    { "id": "observation", "label": "Obserwacja" },
+    { "id": "canon", "label": "Kanon" },
+    { "id": "todo", "label": "Do zrobienia" },
+    { "id": "question", "label": "Pytanie" },
+    { "id": "piza", "label": "Piżą" }
+  ],
+  "successMessage": "NOTATKA ZAPISANA. PAMIĘĆ OPERATORA: LOKALNA. EKSPORT JSON: DOSTĘPNY."
+}

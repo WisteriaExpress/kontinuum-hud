@@ -1,0 +1,371 @@
+[
+  {
+    "id": "route-wisteria",
+    "title": "Trasa Wisterii",
+    "subtitle": "Od braku danych do Oddechu Brzegu",
+    "tone": "wisteria",
+    "status": "canon",
+    "summary": "Ścieżka prowadząca przez główny incydent Sezonu 1: siedem minut nieciągłości, archiwalne znaki, rytm torów, zgodność Vandrossa i finałową klasyfikację Oddech Brzegu.",
+    "episodeIds": [
+      "s1e01",
+      "s1e02",
+      "s1e04",
+      "s1e08",
+      "s1e12"
+    ],
+    "characterIds": [
+      "monika",
+      "hud",
+      "cedric-rowe",
+      "elias-rowe",
+      "orion-vale",
+      "brine"
+    ],
+    "canonIds": [
+      "wisteria-express",
+      "stary-system",
+      "oddech-brzegu",
+      "wypietrzenie-wulkaniczne",
+      "glebiny"
+    ],
+    "locationIds": [
+      "wisteria-express",
+      "archiwum-hud",
+      "studio-cedrica",
+      "obserwatorium-oriona",
+      "podwodne-obserwatorium-brzegowe"
+    ],
+    "mapZoneIds": [
+      "wisteria-line",
+      "astronomical-ring",
+      "lower-threshold",
+      "depths-rim"
+    ],
+    "steps": [
+      {
+        "id": "wisteria-01",
+        "label": "Nieciągłość mapy",
+        "episodeId": "s1e01",
+        "summary": "Wagon obserwacyjny 3 znika z HUD na siedem minut, ale nie znika fizycznie.",
+        "hudNote": "BRAK DANYCH NIE JEST BRAKIEM ZDARZENIA."
+      },
+      {
+        "id": "wisteria-02",
+        "label": "Archiwalny znak",
+        "episodeId": "s1e02",
+        "summary": "HUD znajduje niezgodności i znak starszy niż współczesna Wisteria.",
+        "hudNote": "ŹRÓDŁO: ARCHIWUM / STATUS: NIEPEŁNE."
+      },
+      {
+        "id": "wisteria-03",
+        "label": "Rytm torowy",
+        "episodeId": "s1e04",
+        "summary": "Cedric i Elias odkrywają drugi rytm oraz wskazanie Poziomu Dolnego.",
+        "hudNote": "DŹWIĘK PROWADZI NIŻEJ."
+      },
+      {
+        "id": "wisteria-04",
+        "label": "Vandross i czas",
+        "episodeId": "s1e08",
+        "summary": "Orion Vale łączy siedem minut z astronomiczną zgodnością, bez skrętu w ezoterykę.",
+        "hudNote": "ZGODNOŚĆ: POMIAR, NIE MISTYKA."
+      },
+      {
+        "id": "wisteria-05",
+        "label": "Oddech Brzegu",
+        "episodeId": "s1e12",
+        "summary": "Wisteria przechodzi przez pamięć ruchu bez zagrożenia, a HUD klasyfikuje incydent.",
+        "hudNote": "KONTINUUM JEST TYLKO BRZEGIEM."
+      }
+    ]
+  },
+  {
+    "id": "route-ardeni",
+    "title": "Trasa Ardenów",
+    "subtitle": "Od starego znaku do infrastruktury powrotu",
+    "tone": "arden",
+    "status": "canon-guarded",
+    "summary": "Ścieżka ujawniająca Ardenów jako dawną kulturę techniczno-biologiczno-mineralną, bez magii, okultyzmu i pseudonauki.",
+    "episodeIds": [
+      "s1e02",
+      "s1e06",
+      "s1e07",
+      "s1e10",
+      "s1e11"
+    ],
+    "characterIds": [
+      "monika",
+      "hud",
+      "garret",
+      "emilia-tryhard",
+      "celeste-arden",
+      "rusty",
+      "mossby",
+      "summer-bloom",
+      "elias-rowe",
+      "nervous"
+    ],
+    "canonIds": [
+      "ardeni",
+      "stary-system",
+      "wypietrzenie-wulkaniczne",
+      "glebiny"
+    ],
+    "locationIds": [
+      "archiwum-hud",
+      "wystawa-kontinuum",
+      "kontinuum-city",
+      "poziom-dolny"
+    ],
+    "mapZoneIds": [
+      "city-core",
+      "wisteria-line",
+      "surface-systems",
+      "lower-threshold",
+      "depths-rim"
+    ],
+    "steps": [
+      {
+        "id": "ardeni-01",
+        "label": "Znak nie z tej warstwy",
+        "episodeId": "s1e02",
+        "summary": "Archiwum HUD wskazuje znak niepasujący do współczesnej Wisterii.",
+        "hudNote": "ZNAK: STARSZY NIŻ BIEŻĄCA MAPA."
+      },
+      {
+        "id": "ardeni-02",
+        "label": "Gablota i brak",
+        "episodeId": "s1e06",
+        "summary": "Garret zostawia trop w Gablocie, która przechowuje brak i prowadzi ku Poziomowi Dolnemu.",
+        "hudNote": "BRAK MOŻE MIEĆ KIERUNEK."
+      },
+      {
+        "id": "ardeni-03",
+        "label": "Symbol miasta",
+        "episodeId": "s1e07",
+        "summary": "Emilia widzi z góry symbol łodygi przeciętej pierścieniem.",
+        "hudNote": "SKALA UKRYWAŁA STRUKTURĘ."
+      },
+      {
+        "id": "ardeni-04",
+        "label": "Węzeł pamięci ruchu",
+        "episodeId": "s1e10",
+        "summary": "Ekipa schodzi do tunelu roślinno-mineralnego i odkrywa fragment „...ARDEN”.",
+        "hudNote": "TECHNOLOGIA: RUCH / MINERAŁ / BIOLOGIA."
+      },
+      {
+        "id": "ardeni-05",
+        "label": "Infrastruktura powrotu",
+        "episodeId": "s1e11",
+        "summary": "Stary System zostaje rozpoznany jako lokalna warstwa dziedzictwa Ardenów.",
+        "hudNote": "STARY SYSTEM NIE JEST PEŁNYM WYJAŚNIENIEM."
+      }
+    ]
+  },
+  {
+    "id": "route-brine",
+    "title": "Trasa Brine’a",
+    "subtitle": "Od finału S1 do odpowiedzi Głębin",
+    "tone": "depths",
+    "status": "s2-teaser",
+    "summary": "Ścieżka małego morskiego węża, który nie mówi, nie tłumaczy fabuły, ale płynie za odpowiedzią w stronę głębin.",
+    "episodeIds": [
+      "s1e12"
+    ],
+    "characterIds": [
+      "brine",
+      "hud",
+      "monika"
+    ],
+    "canonIds": [
+      "oddech-brzegu",
+      "glebiny",
+      "wypietrzenie-wulkaniczne"
+    ],
+    "locationIds": [
+      "podwodne-obserwatorium-brzegowe",
+      "row-vandrossa",
+      "klinika-zwierzat-morskich"
+    ],
+    "mapZoneIds": [
+      "harbor-culture",
+      "depths-rim"
+    ],
+    "steps": [
+      {
+        "id": "brine-01",
+        "label": "Świadek finału",
+        "episodeId": "s1e12",
+        "summary": "Brine znajduje się przy odpowiedzi, która zamyka Sezon 1 i otwiera Sezon 2.",
+        "hudNote": "ŚWIADEK: ŻYWY / WERBALIZACJA: BRAK."
+      },
+      {
+        "id": "brine-02",
+        "label": "Nie płynie do miasta",
+        "episodeId": null,
+        "summary": "Brine nie wraca ku światłu Kontinuum. Płynie dalej, w stronę głębin.",
+        "hudNote": "KIERUNEK: ODPOWIEDŹ."
+      },
+      {
+        "id": "brine-03",
+        "label": "Nasłuch obserwatorium",
+        "episodeId": null,
+        "summary": "Podwodne obserwatorium rejestruje komunikaty: NASŁUCHUJĘ. ODPOWIEDZIANO.",
+        "hudNote": "KONTAKT NIEZAKOŃCZONY."
+      },
+      {
+        "id": "brine-04",
+        "label": "Opieka i etyka",
+        "episodeId": null,
+        "summary": "Weterynarze i biolodzy morscy stają się potrzebni, bo żywy świadek nie jest narzędziem do eksploatacji.",
+        "hudNote": "BADANIE WYMAGA TROSKI."
+      }
+    ]
+  },
+  {
+    "id": "route-monika",
+    "title": "Trasa Moniki",
+    "subtitle": "Odpowiedzialność operatora HUD",
+    "tone": "warm",
+    "status": "canon",
+    "summary": "Ścieżka decyzyjna Moniki: od pierwszej nieciągłości, przez procedury i zejście, po odmowę paniki oraz zgodę na uczciwe „nie wiemy jeszcze”.",
+    "episodeIds": [
+      "s1e01",
+      "s1e02",
+      "s1e06",
+      "s1e09",
+      "s1e10",
+      "s1e12"
+    ],
+    "characterIds": [
+      "monika",
+      "hud",
+      "nervous",
+      "rusty",
+      "mossby",
+      "summer-bloom",
+      "elias-rowe",
+      "brine"
+    ],
+    "canonIds": [
+      "kontinuum",
+      "hud",
+      "oddech-brzegu",
+      "piza",
+      "glebiny"
+    ],
+    "locationIds": [
+      "kontinuum-city",
+      "archiwum-hud",
+      "wystawa-kontinuum",
+      "poziom-dolny",
+      "podwodne-obserwatorium-brzegowe"
+    ],
+    "mapZoneIds": [
+      "city-core",
+      "surface-systems",
+      "lower-threshold",
+      "depths-rim"
+    ],
+    "steps": [
+      {
+        "id": "monika-01",
+        "label": "Nie uznawać za błąd wyświetlania",
+        "episodeId": "s1e01",
+        "summary": "Monika traktuje brak danych jako zdarzenie wymagające odpowiedzialności, nie wygodnego zignorowania.",
+        "hudNote": "OPERATOR: AKTYWNY."
+      },
+      {
+        "id": "monika-02",
+        "label": "Procedura kontra panika",
+        "episodeId": "s1e02",
+        "summary": "Monika utrzymuje porządek interpretacji, nawet gdy archiwum zaczyna mówić starszym językiem.",
+        "hudNote": "PANIKA: NIEZALECANA. HERBATA: DOPUSZCZALNA."
+      },
+      {
+        "id": "monika-03",
+        "label": "Zespół zejścia",
+        "episodeId": "s1e09",
+        "summary": "Monika składa ekipę zejścia, nie dlatego że wszystko wie, ale dlatego że miasto wymaga odpowiedzi.",
+        "hudNote": "DOWODZENIE: ODPOWIEDZIALNOŚĆ."
+      },
+      {
+        "id": "monika-04",
+        "label": "Poziom Dolny",
+        "episodeId": "s1e10",
+        "summary": "Monika schodzi niżej razem z ekipą, bez delegowania ryzyka na cudze ręce.",
+        "hudNote": "WEJŚCIE: POTWIERDZONE."
+      },
+      {
+        "id": "monika-05",
+        "label": "Brzeg większej odpowiedzi",
+        "episodeId": "s1e12",
+        "summary": "Finał nie kończy odpowiedzialności. Otwiera Głębiny i nową skalę decyzji.",
+        "hudNote": "NIE WIEMY JESZCZE: ODPOWIEDŹ POPRAWNA."
+      }
+    ]
+  },
+  {
+    "id": "route-mossby-summer",
+    "title": "Trasa Mossby + Summer",
+    "subtitle": "Pamięć biologiczna, hydroponika i ciepłe drobiazgi",
+    "tone": "green",
+    "status": "canon-soft",
+    "summary": "Delikatna ścieżka botaniczno-emocjonalna: rośliny pamiętają rytm, a Mossby okazuje uczucia przez troskę, uważność i botaniczne gesty, bez żartu z zawstydzania.",
+    "episodeIds": [
+      "s1e05",
+      "s1e10"
+    ],
+    "characterIds": [
+      "mossby",
+      "summer-bloom",
+      "monika",
+      "hud"
+    ],
+    "canonIds": [
+      "stary-system",
+      "ardeni",
+      "glebiny"
+    ],
+    "locationIds": [
+      "szklarnia-mossbyego",
+      "poziom-dolny",
+      "klinika-zwierzat-morskich"
+    ],
+    "mapZoneIds": [
+      "surface-systems",
+      "lower-threshold",
+      "harbor-culture"
+    ],
+    "steps": [
+      {
+        "id": "mossby-summer-01",
+        "label": "Mentha memoriosa",
+        "episodeId": "s1e05",
+        "summary": "Mossby i Summer odkrywają, że mięta reaguje na ukryty rytm miasta.",
+        "hudNote": "PAMIĘĆ BIOLOGICZNA: AKTYWNA."
+      },
+      {
+        "id": "mossby-summer-02",
+        "label": "Kierunek wzrostu",
+        "episodeId": "s1e05",
+        "summary": "Rośliny wskazują kierunek, nie przez magię, lecz przez reakcję na rytm, ciepło i warstwy miasta.",
+        "hudNote": "BIOLOGIA: NIE EZOTERYKA."
+      },
+      {
+        "id": "mossby-summer-03",
+        "label": "Zejście z roślinami w pamięci",
+        "episodeId": "s1e10",
+        "summary": "W Poziomie Dolnym pamięć biologiczna łączy się z mineralną i ruchem.",
+        "hudNote": "ROŚLINY / MINERAŁY / RUCH: ZGODNOŚĆ."
+      },
+      {
+        "id": "mossby-summer-04",
+        "label": "Ciepły wątek bez karykatury",
+        "episodeId": null,
+        "summary": "Relacja Mossby’ego i Summer pozostaje subtelna, troskliwa i botaniczna.",
+        "hudNote": "NIE ROBIĆ Z TEGO ŻARTU Z ZAWSTYDZANIA."
+      }
+    ]
+  }
+]

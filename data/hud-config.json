@@ -1,0 +1,112 @@
+{
+  "appName": "Kontinuum HUD",
+  "appVersion": "1.0.0-rc.5",
+  "language": "POLISH",
+  "system": {
+    "status": "ONLINE",
+    "architecture": "SYNC",
+    "patchModel": "INCREMENTAL",
+    "visualMode": "TEXT",
+    "primaryControl": "OPERATOR",
+    "stability": "HIGH",
+    "savepoint": "RC5"
+  },
+  "world": {
+    "name": "Kontinuum",
+    "tagline": "Miasto, które pamięta.",
+    "motto": "Miasto oddycha. My słuchamy.",
+    "style": "Geotermal Art Déco Retrofuture",
+    "tone": "Przytulny luksus z ukrytą tajemnicą."
+  },
+  "rules": [
+    "Aplikacja działa po polsku.",
+    "Interfejs ma wyglądać jak diegetyczny HUD miasta.",
+    "Nie wprowadzać automatycznego trybu symulacji.",
+    "Nie traktować tekstów z grafik jako kanonu.",
+    "Nie mieszać tajemnicy z okultyzmem, ezoteryką ani pseudonauką.",
+    "HUD nie jest wszechwiedzący.",
+    "Ardeni są techniczno-biologiczno-mineralni, nie magiczni.",
+    "Protokół współpracy Monika-HUD v1.0 jest aktywny.",
+    "Komendy „zrób”, „zrób kolejny krok”, „rób”, „Ty dowodzisz” i „komenda lenia” uruchamiają prowadzenie operacyjne.",
+    "Większe zmiany wymagają audytu, savepointu lub wpisu do Decision Log, jeśli dotykają decyzji trwałych.",
+    "Treści pisane przechodzą audyt spójności, brakujących słów i zgodności z kanonem.",
+    "Nazwy grafik są opisowe i nie mogą przemycać magii, okultyzmu ani ezoteryki do kanonu.",
+    "Moduły operacyjne HUD mają dedykowane dokumenty w docs/operational-modules."
+  ],
+  "startupLogs": [
+    {
+      "id": "startup-001",
+      "level": "info",
+      "message": "Archiwum Oddechu Brzegu dostępne."
+    },
+    {
+      "id": "startup-002",
+      "level": "info",
+      "message": "Wisteria Express: incydent sklasyfikowany."
+    },
+    {
+      "id": "startup-003",
+      "level": "warning",
+      "message": "Warstwa głębinowa: nasłuch aktywny."
+    },
+    {
+      "id": "startup-004",
+      "level": "unknown",
+      "message": "Pewność klasyfikacji: niewystarczająca."
+    },
+    {
+      "id": "startup-protocol-001",
+      "level": "info",
+      "message": "Protokół współpracy Monika-HUD v1.0 aktywny."
+    },
+    {
+      "id": "startup-rc5-001",
+      "level": "info",
+      "message": "Pakiet RC5 aktywny."
+    }
+  ],
+  "navigation": [
+    {
+      "id": "archive",
+      "label": "Archiwum: 7 minut Wisterii",
+      "route": "/archive",
+      "status": "available"
+    },
+    {
+      "id": "characters",
+      "label": "Rejestr postaci",
+      "route": "/characters",
+      "status": "available"
+    },
+    {
+      "id": "canon",
+      "label": "Warstwy kanonu",
+      "route": "/canon",
+      "status": "available"
+    },
+    {
+      "id": "gallery",
+      "label": "Galeria obserwacyjna",
+      "route": "/gallery",
+      "status": "available"
+    },
+    {
+      "id": "reports",
+      "label": "Raporty HUD",
+      "route": "/reports",
+      "status": "available"
+    },
+    {
+      "id": "depths",
+      "label": "Głębiny: nasłuch aktywny",
+      "route": "/depths",
+      "status": "teaser"
+    }
+  ],
+  "protocol": {
+    "id": "monika-hud-protocol-v1",
+    "status": "active",
+    "route": "/protocol",
+    "version": "v1.0"
+  }
+}

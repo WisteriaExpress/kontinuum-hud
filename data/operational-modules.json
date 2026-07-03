@@ -1,0 +1,92 @@
+[
+  {
+    "id": "decision-log",
+    "title": "Decision Log",
+    "description": "Rejestr trwałych decyzji projektowych i kanonicznych.",
+    "recommendedRoute": "/decisions",
+    "document": "docs/operational-modules/decision-log.md",
+    "priority": "P1",
+    "status": "documented"
+  },
+  {
+    "id": "savepoints",
+    "title": "Savepoints",
+    "description": "Punkty kontrolne stanu projektu przed większymi zmianami.",
+    "recommendedRoute": "/savepoints",
+    "document": "docs/operational-modules/savepoints.md",
+    "priority": "P1",
+    "status": "documented"
+  },
+  {
+    "id": "parking",
+    "title": "Parking pomysłów",
+    "description": "Bezpieczne miejsce dla dobrych pomysłów, które nie powinny teraz rozwarstwiać projektu.",
+    "recommendedRoute": "/parking",
+    "document": "docs/operational-modules/parking.md",
+    "priority": "P1",
+    "status": "documented"
+  },
+  {
+    "id": "backlog",
+    "title": "Backlog",
+    "description": "Operacyjna lista zadań, priorytetów, statusów i zależności.",
+    "recommendedRoute": "/backlog",
+    "document": "docs/operational-modules/backlog.md",
+    "priority": "P1",
+    "status": "documented"
+  },
+  {
+    "id": "devlog",
+    "title": "Devlog",
+    "description": "Diegetyczna historia zmian aplikacji, decyzji technicznych i rozwoju wersji.",
+    "recommendedRoute": "/devlog",
+    "document": "docs/operational-modules/devlog.md",
+    "priority": "P2",
+    "status": "documented"
+  },
+  {
+    "id": "work-modes",
+    "title": "Tryby pracy HUD",
+    "description": "HUD MODE, CANON MODE, DEV MODE, LORE MODE, AUDYT MODE, PANIKA MODE i KUCHNIA MODE jako moduł sterowania stylem pracy.",
+    "recommendedRoute": "/modes",
+    "document": "docs/operational-modules/work-modes.md",
+    "priority": "P2",
+    "status": "documented"
+  },
+  {
+    "id": "dashboard",
+    "title": "Dashboard projektów",
+    "description": "Centralny ekran statusów projektów, modułów, ryzyk i następnych kroków.",
+    "recommendedRoute": "/dashboard",
+    "document": "docs/operational-modules/dashboard.md",
+    "priority": "P1",
+    "status": "documented"
+  },
+  {
+    "id": "command-palette",
+    "title": "Command Palette",
+    "description": "Interfejs szybkich komend HUD, zgodny z protokołem Monika-HUD.",
+    "recommendedRoute": "/command-palette",
+    "document": "docs/operational-modules/command-palette.md",
+    "priority": "P3",
+    "status": "documented"
+  },
+  {
+    "id": "operational-stop",
+    "title": "STOP OPERACYJNY",
+    "description": "Mechanizm wykrywania rozjazdu projektu i przywracania porządku.",
+    "recommendedRoute": "/stop",
+    "document": "docs/operational-modules/operational-stop.md",
+    "priority": "P1",
+    "status": "documented"
+  },
+  {
+    "id": "response-levels",
+    "title": "Poziomy odpowiedzi L1–L5",
+    "description": "Ustawienie głębokości odpowiedzi: od krótkiej reakcji po dokument produkcyjny.",
+    "recommendedRoute": "/levels",
+    "document": "docs/operational-modules/response-levels.md",
+    "priority": "P3",
+    "status": "documented"
+  }
+]

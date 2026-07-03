@@ -1,0 +1,140 @@
+[
+  {
+    "id": "city-core",
+    "name": "Rdzeń miasta",
+    "subtitle": "Ląd, tarasy, administracja i codzienność HUD",
+    "description": "Stabilna, lądowa część Kontinuum na wypiętrzeniu wulkaniczno-geotermalnym. To tutaj miasto oddycha najgłośniej w procedurach, archiwach i radiu.",
+    "tone": "warm",
+    "locationIds": [
+      "kontinuum-city",
+      "archiwum-hud",
+      "radio-kontinuum"
+    ],
+    "canonIds": [
+      "kontinuum",
+      "hud",
+      "piza"
+    ],
+    "connections": [
+      "wisteria-line",
+      "surface-systems",
+      "lower-threshold"
+    ]
+  },
+  {
+    "id": "wisteria-line",
+    "name": "Linia Wisterii",
+    "subtitle": "Trasa incydentu siedmiu minut",
+    "description": "Warstwa transportowa Sezonu 1. Wisteria nie znika fizycznie — znika z widoku HUD, a jej trasa prowadzi do pierwszego rozpoznania Oddechu Brzegu.",
+    "tone": "wisteria",
+    "locationIds": [
+      "wisteria-express"
+    ],
+    "canonIds": [
+      "wisteria-express",
+      "oddech-brzegu"
+    ],
+    "connections": [
+      "city-core",
+      "lower-threshold",
+      "astronomical-ring"
+    ]
+  },
+  {
+    "id": "surface-systems",
+    "name": "Systemy powierzchniowe",
+    "subtitle": "Szklarnie, studio, wystawa i techniczne odczyty",
+    "description": "Miejsca, w których miasto reaguje na incydent przez dźwięk, biologię, kulturę i dane. To warstwa pośrednia między codziennością a zejściem.",
+    "tone": "green",
+    "locationIds": [
+      "studio-cedrica",
+      "szklarnia-mossbyego",
+      "wystawa-kontinuum"
+    ],
+    "canonIds": [
+      "stary-system"
+    ],
+    "connections": [
+      "city-core",
+      "lower-threshold",
+      "harbor-culture"
+    ]
+  },
+  {
+    "id": "astronomical-ring",
+    "name": "Pierścień astronomiczny",
+    "subtitle": "Vandross, skala i odczyt z góry",
+    "description": "Warstwa zgodności astronomicznych i perspektywy. Orion i Emilia pokazują, że część odpowiedzi była ukryta nie w szczególe, lecz w skali.",
+    "tone": "violet",
+    "locationIds": [
+      "obserwatorium-oriona"
+    ],
+    "canonIds": [
+      "wypietrzenie-wulkaniczne"
+    ],
+    "connections": [
+      "wisteria-line",
+      "lower-threshold",
+      "depths-rim"
+    ]
+  },
+  {
+    "id": "lower-threshold",
+    "name": "Próg Poziomu Dolnego",
+    "subtitle": "Stary System i infrastruktura powrotu",
+    "description": "Roślinno-mineralna warstwa pod miastem. Nie jest magiczna. Jest lokalnym systemem pamięci ruchu, nacisku, dźwięku, kierunku i powrotu.",
+    "tone": "arden",
+    "locationIds": [
+      "poziom-dolny"
+    ],
+    "canonIds": [
+      "stary-system",
+      "ardeni"
+    ],
+    "connections": [
+      "city-core",
+      "wisteria-line",
+      "surface-systems",
+      "depths-rim"
+    ]
+  },
+  {
+    "id": "harbor-culture",
+    "name": "Brzeg portowy",
+    "subtitle": "Mgliste obserwacje, zwierzęta i kultura brzegu",
+    "description": "Strefa ludzi, którzy długo patrzą w wodę, i tych, którzy opiekują się stworzeniami. Jaracze dymowego ziela nie są mistykami — są cierpliwymi obserwatorami mgły, prądów i zachowań zwierząt.",
+    "tone": "amber",
+    "locationIds": [
+      "mgliste-tikibary",
+      "klinika-zwierzat-morskich"
+    ],
+    "canonIds": [
+      "glebiny"
+    ],
+    "connections": [
+      "city-core",
+      "surface-systems",
+      "depths-rim"
+    ]
+  },
+  {
+    "id": "depths-rim",
+    "name": "Krawędź Głębin",
+    "subtitle": "Obserwatoria, rowy i pamięć dłuższa niż miasto",
+    "description": "Granica Sezonu 2. Tu kończy się komfort mapy miasta, a zaczyna przestrzeń, w której Brine płynie za odpowiedzią, a HUD mówi: nie wiem jeszcze.",
+    "tone": "depths",
+    "locationIds": [
+      "podwodne-obserwatorium-brzegowe",
+      "row-vandrossa"
+    ],
+    "canonIds": [
+      "glebiny",
+      "wypietrzenie-wulkaniczne"
+    ],
+    "connections": [
+      "astronomical-ring",
+      "lower-threshold",
+      "harbor-culture"
+    ]
+  }
+]

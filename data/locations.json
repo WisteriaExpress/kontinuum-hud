@@ -1,0 +1,201 @@
+[
+  {
+    "id": "kontinuum-city",
+    "name": "Kontinuum",
+    "type": "city",
+    "canonStatus": "canon",
+    "summary": "Miasto na wypiętrzeniu wulkaniczno-geotermalnym.",
+    "description": "Stabilne miasto z lądem, portem, tarasami, dzielnicami, farmami i koleją, otoczone głębokimi wodami.",
+    "relatedCanon": [
+      "kontinuum",
+      "wypietrzenie-wulkaniczne"
+    ],
+    "relatedEpisodes": [
+      "s1e01",
+      "s1e12"
+    ],
+    "image": "/concept-art/imported/a-highly-detailed-panoramic-illustrated-map-poster.png"
+  },
+  {
+    "id": "wisteria-express",
+    "name": "Wisteria Express",
+    "type": "transport",
+    "canonStatus": "canon",
+    "summary": "Pociąg związany z incydentem siedmiu minut.",
+    "description": "Wagon obserwacyjny 3 znika z HUD na siedem minut, ale nie znika fizycznie z torów.",
+    "relatedCanon": [
+      "wisteria-express",
+      "oddech-brzegu"
+    ],
+    "relatedEpisodes": [
+      "s1e01",
+      "s1e12"
+    ],
+    "image": "/concept-art/imported/miasto-wisterii-sezon-1.png"
+  },
+  {
+    "id": "archiwum-hud",
+    "name": "Archiwum HUD",
+    "type": "archive",
+    "canonStatus": "working",
+    "summary": "Systemowy rejestr niezgodności, raportów i dawnych znaków.",
+    "description": "Miejsce danych, błędów, pozornych nieciągłości i klasyfikacji, które prowadzą do odkrycia głębszej warstwy miasta.",
+    "relatedCanon": [
+      "hud"
+    ],
+    "relatedEpisodes": [
+      "s1e02"
+    ],
+    "image": "/concept-art/imported/a-dark-cozy-hud-dashboard-ui-fantasy-system-in.png"
+  },
+  {
+    "id": "studio-cedrica",
+    "name": "Studio Cedrica",
+    "type": "studio",
+    "canonStatus": "working",
+    "summary": "Miejsce analizy akustycznej i rytmów miasta.",
+    "description": "Cedric analizuje tu dźwięki, echa i drugi rytm torowy prowadzący ku Poziomowi Dolnemu.",
+    "relatedCanon": [
+      "hud"
+    ],
+    "relatedEpisodes": [
+      "s1e04"
+    ],
+    "image": "/concept-art/imported/interfejs-diagnostyczny-w-steampunkowym-stylu.png"
+  },
+  {
+    "id": "szklarnia-mossbyego",
+    "name": "Szklarnia Mossby’ego",
+    "type": "greenhouse",
+    "canonStatus": "working",
+    "summary": "Roślinno-archiwalna przestrzeń Mossby’ego.",
+    "description": "Miejsce badań nad pamięcią biologiczną, hydroponiką i reakcją roślin na rytm miasta.",
+    "relatedCanon": [
+      "stary-system"
+    ],
+    "relatedEpisodes": [
+      "s1e05"
+    ],
+    "image": "/concept-art/imported/zote-godziny-w-ogrodowym-miescie.png"
+  },
+  {
+    "id": "wystawa-kontinuum",
+    "name": "Wielka Wystawa Kontinuum",
+    "type": "exhibition",
+    "canonStatus": "working",
+    "summary": "Kulturowa przestrzeń aktywacji społecznej w S1.",
+    "description": "Wystawa staje się nie tylko wydarzeniem kultury, ale częścią mechanizmu odpowiedzi miasta.",
+    "relatedCanon": [
+      "gablota",
+      "oddech-brzegu"
+    ],
+    "relatedEpisodes": [
+      "s1e06",
+      "s1e09"
+    ],
+    "image": "/concept-art/imported/wielka-wystawa-kontinuum-nad-morzem.png"
+  },
+  {
+    "id": "poziom-dolny",
+    "name": "Poziom Dolny",
+    "type": "underground",
+    "canonStatus": "canon",
+    "summary": "Warstwa pod Kontinuum związana ze Starym Systemem.",
+    "description": "Roślinno-mineralne tunele, Węzły pamięci ruchu i lokalne ślady Ardenów.",
+    "relatedCanon": [
+      "stary-system",
+      "ardeni"
+    ],
+    "relatedEpisodes": [
+      "s1e10",
+      "s1e11"
+    ],
+    "image": "/concept-art/imported/kopalnia-artefaktow-w-kontinuum.png"
+  },
+  {
+    "id": "obserwatorium-oriona",
+    "name": "Obserwatorium Oriona",
+    "type": "observatory",
+    "canonStatus": "working",
+    "summary": "Miejsce badań Vandrossa i zgodności astronomicznych.",
+    "description": "Orion Vale łączy tu układ miasta z Vandrossem, trzecim księżycem i osią Wrót.",
+    "relatedCanon": [
+      "vandross"
+    ],
+    "relatedEpisodes": [
+      "s1e08"
+    ],
+    "image": "/concept-art/imported/steampunk-study-with-holographic-interface.png"
+  },
+  {
+    "id": "radio-kontinuum",
+    "name": "Radio Kontinuum",
+    "type": "radio",
+    "canonStatus": "working",
+    "summary": "Głos społeczny miasta, Thomas i Cristina.",
+    "description": "Miejsce, gdzie Kroniki, komentarze kultury i miejskie plotki zyskują formę radiową.",
+    "relatedCanon": [
+      "kontinuum"
+    ],
+    "relatedEpisodes": [
+      "s1e03",
+      "s1e09"
+    ],
+    "image": "/concept-art/imported/kroniki-lady-hudington-wieczor-peen-tajemnic.png"
+  },
+  {
+    "id": "podwodne-obserwatorium-brzegowe",
+    "name": "Podwodne Obserwatorium Brzegowe",
+    "type": "underwater-observatory",
+    "canonStatus": "working",
+    "summary": "Pierwsza lokacja S2, w której HUD rejestruje odpowiedź z głębin.",
+    "description": "Panoramiczne szkło, mosiężne elementy, ciśnieniowe drzwi i widok na wodę, która nie jest już tylko tłem miasta.",
+    "relatedCanon": [
+      "glebiny"
+    ],
+    "relatedEpisodes": [
+      "s1e12"
+    ],
+    "image": "/concept-art/imported/kosmiczna-przybrzezna-metropolia-noca.png"
+  },
+  {
+    "id": "row-vandrossa",
+    "name": "Rów Vandrossa",
+    "type": "depth-trench",
+    "canonStatus": "working",
+    "summary": "Głęboki rów powiązany z kierunkiem Sezonu 2.",
+    "description": "Rów po stronie, gdzie układ miasta, Vandross i dawne osie Ardenów zaczynają tworzyć nową zgodność.",
+    "relatedCanon": [
+      "glebiny",
+      "vandross"
+    ],
+    "relatedEpisodes": [],
+    "image": "/concept-art/imported/nocny-port-steampunk-w-blasku-ksiezyca.png"
+  },
+  {
+    "id": "mgliste-tikibary",
+    "name": "Mgliste Tikibary Brzegu",
+    "type": "port-culture",
+    "canonStatus": "working",
+    "summary": "Portowo-bagienno-tikibarowa przestrzeń jaraczy dymowego ziela.",
+    "description": "Miejsce powolnych rozmów, długiego patrzenia w wodę i obserwacji, które po czasie okazują się trafne.",
+    "relatedCanon": [
+      "glebiny"
+    ],
+    "relatedEpisodes": [],
+    "image": "/concept-art/imported/tiki-bar-nad-zatoka.png"
+  },
+  {
+    "id": "klinika-zwierzat-morskich",
+    "name": "Klinika Zwierząt Morskich i Portowych",
+    "type": "clinic",
+    "canonStatus": "working",
+    "summary": "Ciepła, praktyczna lokacja dla Brine’a, żółwi i stworzeń portowych.",
+    "description": "Miejsce troski weterynarzy i biologów morskich; etyczna przeciwwaga dla czysto technicznej eksploracji głębin.",
+    "relatedCanon": [
+      "glebiny"
+    ],
+    "relatedEpisodes": [],
+    "image": "/concept-art/imported/sklep-wedkarski-przy-przystani.png"
+  }
+]

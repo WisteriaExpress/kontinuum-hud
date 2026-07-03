@@ -1,0 +1,133 @@
+{
+  "moduleId": "release-candidate",
+  "version": "1.0.0-rc.5",
+  "title": "Kontinuum HUD App — Release Candidate rc.5",
+  "status": "showcase-ready",
+  "classification": "WERSJA POKAZOWA / KANDYDAT DO V1.0",
+  "summary": "Wersja rc.5 po audycie treści pisanych, korekcie referencji, uzupełnieniu kanonu i oczyszczeniu nazw grafik.",
+  "goNoGo": [
+    {
+      "id": "core-routes",
+      "label": "Wszystkie główne route’y istnieją",
+      "status": "pass",
+      "note": "Status, archiwum, timeline, postacie, lokacje, mapa, trasy, kanon, wyszukiwarka, relacje, graf, galeria, raporty, notatki, eksport, audyt, Głębiny i release."
+    },
+    {
+      "id": "operational-protocol",
+      "label": "Protokół współpracy Monika-HUD aktywny",
+      "status": "pass",
+      "note": "Route /protocol, dane operational-protocol.json oraz PDF źródłowy są w paczce projektu."
+    },
+    {
+      "id": "season-1-full",
+      "label": "Sezon 1 ma 12 pełnych odcinków",
+      "status": "pass",
+      "note": "Każdy odcinek zawiera stałe sekcje czytnika."
+    },
+    {
+      "id": "canon-audit",
+      "label": "Kanon krytyczny zabezpieczony",
+      "status": "pass",
+      "note": "Ardeni nie są magiczni, HUD nie jest wszechwiedzący, Brine i Percy pozostają zwierzętami."
+    },
+    {
+      "id": "visual-assets",
+      "label": "Grafiki zaimportowane i powiązane",
+      "status": "pass",
+      "note": "Assety są użyte jako materiały wizualne, nie jako automatyczne źródło kanonu."
+    },
+    {
+      "id": "operator-tools",
+      "label": "Narzędzia operatora działają statycznie",
+      "status": "pass",
+      "note": "Notatki, zgłoszenia i eksport pakietu operatorskiego są obecne."
+    },
+    {
+      "id": "local-build",
+      "label": "Build lokalny po npm install",
+      "status": "manual",
+      "note": "Wymaga uruchomienia lokalnego: npm install, npm run validate, npm run build."
+    },
+    {
+      "id": "content-audit-rc5",
+      "label": "Audyt treści pisanych i zgodności z kanonem",
+      "status": "pass",
+      "note": "Treści odcinków, kanonu, raportów i nazw grafik zostały sprawdzone oraz poprawione."
+    }
+  ],
+  "showcaseFlow": [
+    {
+      "step": 1,
+      "route": "/",
+      "title": "Status HUD",
+      "goal": "Pokazać klimat miasta i moduły aplikacji."
+    },
+    {
+      "step": 2,
+      "route": "/protocol",
+      "title": "Protokół Monika-HUD",
+      "goal": "Pokazać tryby pracy, komendy operacyjne, savepointy, audyty i zasady prowadzenia projektu."
+    },
+    {
+      "step": 3,
+      "route": "/archive",
+      "title": "Archiwum S1",
+      "goal": "Pokazać pełną listę 12 odcinków."
+    },
+    {
+      "step": 4,
+      "route": "/archive/s1e01",
+      "title": "Czytnik odcinka",
+      "goal": "Pokazać tryb czytania i strukturę odcinka."
+    },
+    {
+      "step": 5,
+      "route": "/timeline",
+      "title": "Timeline",
+      "goal": "Pokazać narastanie tajemnicy Sezonu 1."
+    },
+    {
+      "step": 6,
+      "route": "/map",
+      "title": "Atlas lokacji",
+      "goal": "Pokazać geografię Kontinuum i przejście ku Głębinom."
+    },
+    {
+      "step": 7,
+      "route": "/routes",
+      "title": "Trasy fabularne",
+      "goal": "Pokazać ścieżki Wisterii, Ardenów, Brine’a, Moniki i Mossby + Summer."
+    },
+    {
+      "step": 8,
+      "route": "/graph?node=canon:ardeni&mode=neighborhood",
+      "title": "Graf kanonu",
+      "goal": "Pokazać sąsiedztwo Ardenów i kontrolę powiązań."
+    },
+    {
+      "step": 9,
+      "route": "/gallery",
+      "title": "Galeria",
+      "goal": "Pokazać concept arty i statusy kanoniczności."
+    },
+    {
+      "step": 10,
+      "route": "/audit",
+      "title": "Audyt kanonu",
+      "goal": "Pokazać automatyczną kontrolę zasad krytycznych."
+    },
+    {
+      "step": 11,
+      "route": "/depths",
+      "title": "Głębiny",
+      "goal": "Zamknąć prezentację teaserem Sezonu 2."
+    }
+  ],
+  "knownLimitations": [
+    "To nadal release candidate, nie wersja produkcyjna z backendem.",
+    "Notatki i zgłoszenia są lokalne w localStorage.",
+    "Grafiki są materiałem wizualnym; teksty na grafikach nie są kanonem.",
+    "Pełny build należy potwierdzić lokalnie po npm install.",
+    "Protokół w aplikacji jest streszczeniem operacyjnym; PDF źródłowy pozostaje dokumentem nadrzędnym do ręcznej weryfikacji."
+  ]
+}

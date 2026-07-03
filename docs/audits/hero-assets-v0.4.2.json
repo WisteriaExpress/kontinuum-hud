@@ -1,0 +1,11 @@
+{
+  "version": "0.4.2",
+  "status": "OK",
+  "heroSlots": ["home", "hud", "archive", "timeline", "city", "monika", "arden", "depths", "brine", "wisteria"],
+  "canonRisk": "low",
+  "notes": [
+    "Hero assety są wizualne, nie automatycznie kanoniczne.",
+    "Brine hero asset pozostaje inspiration z powodu źródłowego języka magicznego.",
+    "Ardeni pozostają techniczno-biologiczno-mineralni."
+  ]
+}

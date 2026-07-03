@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-06-14T17:39:00.819Z",
+  "status": "OK",
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "episodes": 12,
+    "characters": 16,
+    "canon": 21,
+    "gallery": 59,
+    "locations": 13,
+    "mapZones": 7,
+    "storyRoutes": 5,
+    "reports": 6,
+    "heroAssets": 10,
+    "visualLinks": 29,
+    "noteScopes": 4,
+    "noteCategories": 5,
+    "exportFormats": 2,
+    "auditModule": 1,
+    "releaseModule": 1,
+    "protocolModule": 1,
+    "searchIndexMinimum": 140
+  }
+}

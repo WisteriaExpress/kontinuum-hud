@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hero-home",
+    "slot": "home",
+    "label": "Ekran startowy HUD",
+    "galleryId": "imported-004-a-detailed-cinematic-concept-art-poster-",
+    "title": "Plakat koncepcyjny Kontinuum",
+    "src": "/concept-art/imported/a-detailed-cinematic-concept-art-poster-environm.png",
+    "category": "concept",
+    "canonStatus": "candidate",
+    "description": "Główna grafika wejściowa aplikacji. Wybrana za zgodność z atmosferą HUD miasta i Art Déco retrofuture.",
+    "canonNote": "Hero asset zatwierdzony do użycia wizualnego w aplikacji. Teksty i detale na grafice nadal nie stanowią automatycznie kanonu."
+  },
+  {
+    "id": "hero-hud",
+    "slot": "hud",
+    "label": "Panel HUD",
+    "galleryId": "imported-003-a-dark-cozy-hud-dashboard-ui-fantasy-sys",
+    "title": "Ciemny, przytulny dashboard HUD",
+    "src": "/concept-art/imported/a-dark-cozy-hud-dashboard-ui-fantasy-system-in.png",
+    "category": "hud",
+    "canonStatus": "candidate",
+    "description": "Grafika systemowa do modułów technicznych, statusów i raportów HUD.",
+    "canonNote": "Hero asset zatwierdzony do użycia wizualnego w aplikacji. Teksty i detale na grafice nadal nie stanowią automatycznie kanonu."
+  },
+  {
+    "id": "hero-archive",
+    "slot": "archive",
+    "label": "Archiwum Wisterii",
+    "galleryId": "imported-019-a-vintage-retro-futuristic-poster-infogr",
+    "title": "Infografika Wisterii",
+    "src": "/concept-art/imported/a-vintage-retro-futuristic-poster-infographic-desi.png",
+    "category": "concept",
+    "canonStatus": "candidate",
+    "description": "Hero asset dla archiwum Sezonu 1 i incydentu Wisterii.",
+    "canonNote": "Hero asset zatwierdzony do użycia wizualnego w aplikacji. Teksty i detale na grafice nadal nie stanowią automatycznie kanonu."
+  },
+  {
+    "id": "hero-timeline",
+    "slot": "timeline",
+    "label": "Timeline Sezonu 1",
+    "galleryId": "imported-011-a-highly-detailed-ornate-infographic-pos",
+    "title": "Ornamentalny układ sezonu",
+    "src": "/concept-art/imported/a-highly-detailed-ornate-infographic-poster-layou.png",
+    "category": "concept",
+    "canonStatus": "candidate",
+    "description": "Grafika wspierająca oś sezonu i układ raportowy odcinków.",
+    "canonNote": "Hero asset zatwierdzony do użycia wizualnego w aplikacji. Teksty i detale na grafice nadal nie stanowią automatycznie kanonu."
+  },
+  {
+    "id": "hero-city",
+    "slot": "city",
+    "label": "Miasto Kontinuum",
+    "galleryId": "imported-012-a-highly-detailed-panoramic-illustrated-",
+    "title": "Panoramiczna mapa miasta",
+    "src": "/concept-art/imported/a-highly-detailed-panoramic-illustrated-map-poster.png",
+    "category": "city",
+    "canonStatus": "candidate",
+    "description": "Hero asset miasta na potrzeby późniejszej mapy i ekranu Kontinuum.",
+    "canonNote": "Hero asset zatwierdzony do użycia wizualnego w aplikacji. Teksty i detale na grafice nadal nie stanowią automatycznie kanonu."
+  },
+  {
+    "id": "hero-monika",
+    "slot": "monika",
+    "label": "Monika / stanowisko operatorskie",
+    "galleryId": "imported-028-ciepa-pracownia-z-futurystycznym-monitor",
+    "title": "Ciepła pracownia z futurystycznym monitorem",
+    "src": "/concept-art/imported/ciepa-pracownia-z-futurystycznym-monitorem.png",
+    "category": "hud",
+    "canonStatus": "candidate",
+    "description": "Najbliższa aktualnie grafika operatorsko-pracowniana dla osi Moniki. Nie jest finalnym portretem postaci.",
+    "canonNote": "Hero asset zatwierdzony do użycia wizualnego w aplikacji. Teksty i detale na grafice nadal nie stanowią automatycznie kanonu."
+  },
+  {
+    "id": "hero-arden",
+    "slot": "arden",
+    "label": "Ardeni / Poziom Dolny",
+    "galleryId": "imported-032-kopalnia-artefaktow-w-kontinuum",
+    "title": "Kopalnia struktur Ardenów w Kontinuum",
+    "src": "/concept-art/imported/kopalnia-artefaktow-w-kontinuum.png",
+    "category": "arden",
+    "canonStatus": "inspiration",
+    "description": "Materiał dla Poziomu Dolnego i dziedzictwa Ardenów. Interpretować techniczno-mineralnie, bez magii.",
+    "canonNote": "Interpretować jako struktury mineralno-inżynieryjne Ardenów, nie jako magiczne artefakty."
+  },
+  {
+    "id": "hero-depths",
+    "slot": "depths",
+    "label": "Głębiny",
+    "galleryId": "imported-033-kosmiczna-przybrzezna-metropolia-noca",
+    "title": "Przybrzeżna metropolia nocą",
+    "src": "/concept-art/imported/kosmiczna-przybrzezna-metropolia-noca.png",
+    "category": "depths",
+    "canonStatus": "candidate",
+    "description": "Hero asset dla Sezonu 2: Głębiny, oceanicznej skali i nasłuchu.",
+    "canonNote": "Hero asset zatwierdzony do użycia wizualnego w aplikacji. Teksty i detale na grafice nadal nie stanowią automatycznie kanonu."
+  },
+  {
+    "id": "hero-brine",
+    "slot": "brine",
+    "label": "Brine / inspiracja morska",
+    "galleryId": "imported-038-magiczny-port-z-morska-istota",
+    "title": "Port głębinowy z morską istotą",
+    "src": "/concept-art/imported/magiczny-port-z-morska-istota.png",
+    "category": "depths",
+    "canonStatus": "inspiration",
+    "description": "Inspiracja wizualna dla morskiego świadka i portu głębinowego. Asset pozostaje nastrojowy, niekanoniczny.",
+    "canonNote": "Traktować wyłącznie jako inspirację wizualną. Brine nie mówi, nie jest maskotką i nie ma funkcji magicznej."
+  },
+  {
+    "id": "hero-wisteria",
+    "slot": "wisteria",
+    "label": "Wisteria Express",
+    "galleryId": "imported-039-miasto-wisterii-sezon-1",
+    "title": "Wisteria — Sezon 1",
+    "src": "/concept-art/imported/miasto-wisterii-sezon-1.png",
+    "category": "wisteria-express",
+    "canonStatus": "candidate",
+    "description": "Grafika sezonowa dla Wisteria Express i odcinków S1.",
+    "canonNote": "Hero asset zatwierdzony do użycia wizualnego w aplikacji. Teksty i detale na grafice nadal nie stanowią automatycznie kanonu."
+  }
+]

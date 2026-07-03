@@ -1,0 +1,350 @@
+[
+  {
+    "id": "kontinuum",
+    "title": "Kontinuum",
+    "category": "world",
+    "canonStatus": "canon",
+    "summary": "Miasto, które pamięta.",
+    "description": "Kontinuum to miasto na wypiętrzeniu wulkaniczno-geotermalnym, łączące ciepło, elegancję, technologię, geotermię, ocean, codzienny absurd, wspólnotę, tajemnicę i pamięć miasta.",
+    "rules": [
+      "Nie jest światem zalanym wodą.",
+      "Tuż za brzegiem zaczynają się głębokie wody.",
+      "Styl: Geotermal Art Déco Retrofuture."
+    ],
+    "related": []
+  },
+  {
+    "id": "hud",
+    "title": "HUD",
+    "category": "system",
+    "canonStatus": "canon",
+    "summary": "System miasta i quasi-bohater.",
+    "description": "Po finale S1 HUD jest zmieniony, nie wszechwiedzący i zdolny do nasłuchiwania warstw.",
+    "rules": [
+      "HUD nie jest wszechwiedzący.",
+      "HUD nie jest bogiem ani pełnym AI.",
+      "HUD może powiedzieć: nie wiem jeszcze.",
+      "HUD nie udaje pewności, gdy danych jest za mało."
+    ],
+    "related": []
+  },
+  {
+    "id": "wypietrzenie-wulkaniczne",
+    "title": "Wypiętrzenie wulkaniczne",
+    "category": "geology",
+    "canonStatus": "canon",
+    "summary": "Geologiczny fundament Kontinuum, otoczony głębokimi wodami.",
+    "description": "Kontinuum leży na wypiętrzeniu wulkaniczno-geotermalnym. Dookoła miasta szybko zaczynają się głębiny, rowy, ściany podwodne, mineralne wychodnie i przestrzeń dla ogromnych stworzeń.",
+    "rules": [
+      "Miasto jest stabilne i lądowe.",
+      "Głębia zaczyna się tuż za brzegiem."
+    ],
+    "related": []
+  },
+  {
+    "id": "wisteria-express",
+    "title": "Wisteria Express",
+    "category": "transport",
+    "canonStatus": "canon",
+    "summary": "Pociąg związany z głównym incydentem S1.",
+    "description": "Wagon obserwacyjny Wisteria Express znika z HUD dokładnie na siedem minut, co prowadzi do odkrycia Starego Systemu.",
+    "rules": [
+      "Wisteria nie znika fizycznie.",
+      "Znika z widoku HUD.",
+      "Incydent zostaje sklasyfikowany jako Oddech Brzegu."
+    ],
+    "related": []
+  },
+  {
+    "id": "stary-system",
+    "title": "Stary System",
+    "category": "infrastructure",
+    "canonStatus": "canon",
+    "summary": "Lokalna warstwa dziedzictwa Ardenów pod Kontinuum — infrastruktura powrotu.",
+    "description": "Stary System pamięta ruch, nacisk, dźwięk, kierunki, miejsca powrotu, roślinny wzrost, brak i rytm miasta.",
+    "rules": [
+      "Nie jest zwykłą maszyną.",
+      "Nie jest magią.",
+      "Nie jest pełnym wyjaśnieniem Ardenów."
+    ],
+    "related": []
+  },
+  {
+    "id": "ardeni",
+    "title": "Ardeni",
+    "category": "culture",
+    "canonStatus": "canon",
+    "summary": "Dawna wysoko rozwinięta kultura techniczno-biologiczno-mineralna Miasta Poniżej.",
+    "description": "Ardeni nie czarowali światem. Ardeni nauczyli świat pamiętać.",
+    "rules": [
+      "Nie są magiczni.",
+      "Nie są okultystyczni.",
+      "Technologia: ruch, geotermia, rośliny, minerały, kwarc, akustyka i głębiny.",
+      "Ardeni nie są magiczni ani okultystyczni; ich dziedzictwo bada się przez pomiar i rzemiosło."
+    ],
+    "related": []
+  },
+  {
+    "id": "oddech-brzegu",
+    "title": "Oddech Brzegu",
+    "category": "classification",
+    "canonStatus": "canon",
+    "summary": "Finałowa klasyfikacja incydentu Wisterii w S1.",
+    "description": "Siedem minut było testem zgodności, próbą kontaktu i sprawdzeniem, czy współczesne Kontinuum potrafi odpowiedzieć na rytm Ardenów.",
+    "rules": [
+      "Nie oznacza katastrofy.",
+      "Prowadzi do wniosku: Kontinuum jest tylko brzegiem."
+    ],
+    "related": []
+  },
+  {
+    "id": "glebiny",
+    "title": "Głębiny",
+    "category": "season-2",
+    "canonStatus": "canon",
+    "summary": "Większa skala systemów Ardenów i pamięci świata wokół wypiętrzenia Kontinuum.",
+    "description": "Głębiny zawierają podwodne obserwatoria, rowy, mineralne wychodnie, bioluminescencyjne sieci i ślady starszej pamięci niż miasto.",
+    "rules": [
+      "Są realne, geologiczne i biologiczne.",
+      "Nie są mistyczną przestrzenią.",
+      "Pamiętają dłużej niż miasto.",
+      "Nie są mistyczną przestrzenią ani pretekstem do okultyzmu."
+    ],
+    "related": []
+  },
+  {
+    "id": "piza",
+    "title": "Piżą",
+    "category": "phenomenon",
+    "canonStatus": "canon",
+    "summary": "Fenomen Moniki. Definicja: odmowa dostępu.",
+    "description": "Nikt nie wie, czym jest piżą. Monika nie wyjaśnia. HUD może klasyfikować: KATEGORIA: PIŻĄ. DEFINICJA: ODMOWA DOSTĘPU.",
+    "rules": [
+      "Nie wyjaśniać nadmiernie.",
+      "Nie robić z piżą wielkiej metafizyki."
+    ],
+    "related": []
+  },
+  {
+    "id": "poziom-dolny",
+    "title": "Poziom Dolny",
+    "category": "location",
+    "canonStatus": "canon",
+    "summary": "Warstwa pod Kontinuum związana ze Starym Systemem i lokalnym dziedzictwem Ardenów.",
+    "description": "Poziom Dolny zawiera roślinno-mineralne tunele, Węzły pamięci ruchu i lokalne ślady infrastruktury powrotu. Nie jest lochami, świątynią ani magicznym podziemiem.",
+    "rules": [
+      "Nie jest magicznym podziemiem.",
+      "Jest warstwą techniczno-biologiczno-mineralną.",
+      "Prowadzi do większej skali głębin, ale jej jeszcze nie wyjaśnia."
+    ],
+    "related": [
+      "stary-system",
+      "ardeni",
+      "glebiny"
+    ]
+  },
+  {
+    "id": "gablota",
+    "title": "Gablota",
+    "category": "object",
+    "canonStatus": "canon",
+    "summary": "Obiekt związany z pamięcią braku i połączeniem z Poziomem Dolnym.",
+    "description": "Szklana Gablota przechowuje brak jako ślad kierunku i nieobecności. Jest prototypowym tropem Starego Systemu, nie magicznym artefaktem.",
+    "rules": [
+      "Nie traktować jej jako magicznego artefaktu.",
+      "Przechowuje brak jako informację systemową.",
+      "Łączy trop Garreta z Poziomem Dolnym."
+    ],
+    "related": [
+      "garret",
+      "poziom-dolny",
+      "stary-system"
+    ]
+  },
+  {
+    "id": "vandross",
+    "title": "Vandross",
+    "category": "astronomy",
+    "canonStatus": "canon",
+    "summary": "Trzeci księżyc powiązany ze zgodnością symbolu miasta, czasem siedmiu minut i osią Wrót.",
+    "description": "Vandross jest elementem astronomicznego pomiaru, który Orion Vale łączy z geometrią miasta i dawnym oknem zgodności. Nie jest znakiem astrologicznym ani ezoterycznym.",
+    "rules": [
+      "Zgodności astronomiczne są pomiarem i architekturą, nie astrologią.",
+      "Nie skręcać w ezoterykę.",
+      "Vandross wspiera analizę czasu, kierunku i geometrii."
+    ],
+    "related": [
+      "orion-vale",
+      "wrota",
+      "stary-system"
+    ]
+  },
+  {
+    "id": "pamiec-biologiczna",
+    "title": "Pamięć biologiczna",
+    "category": "biology",
+    "canonStatus": "canon",
+    "summary": "Zdolność żywych struktur do reagowania na rytm, ciepło, kierunek i powtarzalne warunki.",
+    "description": "Pamięć biologiczna w Kontinuum działa przez obserwowalne reakcje roślin, wzrostu, rytmu i środowiska. Nie jest uczuciową magią roślin.",
+    "rules": [
+      "Nie antropomorfizować roślin nadmiernie.",
+      "Reakcje roślin są biologiczne, cieplne i rytmiczne.",
+      "Mossby i Summer badają je przez obserwację, nie mistycyzm."
+    ],
+    "related": [
+      "mossby",
+      "summer-bloom",
+      "mentha-memoriosa",
+      "stary-system"
+    ]
+  },
+  {
+    "id": "mentha-memoriosa",
+    "title": "Mentha memoriosa",
+    "category": "biology",
+    "canonStatus": "canon",
+    "summary": "Mięta reagująca na ukryty rytm miasta i wskazująca kierunek Poziomu Dolnego.",
+    "description": "Mentha memoriosa jest rośliną używaną przez Mossby’ego i Summer jako wskaźnik reakcji biologicznej na rytm i ciepło. Jej zachowanie jest powtarzalne, nie magiczne.",
+    "rules": [
+      "Roślina reaguje, nie przemawia.",
+      "Wskazuje kierunek przez wzrost i odchylenie liści.",
+      "Nie traktować jej jako wyroczni."
+    ],
+    "related": [
+      "pamiec-biologiczna",
+      "mossby",
+      "summer-bloom",
+      "stary-system"
+    ]
+  },
+  {
+    "id": "wrota",
+    "title": "Wrota",
+    "category": "astronomy-architecture",
+    "canonStatus": "working",
+    "summary": "Oś zgodności powiązana z Vandrossem, miastem i dawną geometrią Ardenów.",
+    "description": "Wrota są roboczą nazwą osi zgodności astronomiczno-architektonicznej. Oznaczają układ pomiarowy, nie portal magiczny.",
+    "rules": [
+      "Nie interpretować jako magicznego portalu.",
+      "Traktować jako oś pomiaru i geometrii.",
+      "Utrzymywać status roboczy do pełnego rozwinięcia."
+    ],
+    "related": [
+      "vandross",
+      "ardeni",
+      "stary-system"
+    ]
+  },
+  {
+    "id": "symbol-lodygi-i-pierscienia",
+    "title": "Symbol łodygi przeciętej pierścieniem",
+    "category": "symbol",
+    "canonStatus": "canon",
+    "summary": "Wzór widoczny w skali miasta, łączący układ Kontinuum z dziedzictwem Ardenów.",
+    "description": "Symbol nie jest przypadkową dekoracją. Jest strukturą przestrzenną widoczną dopiero z odpowiedniej perspektywy, odkrytą przez Emilię Tryhard.",
+    "rules": [
+      "Nie traktować symbolu jako ezoterycznego znaku.",
+      "Jest układem przestrzennym i nośnikiem pamięci.",
+      "Wzmacnia perspektywę skali, nie mistycyzm."
+    ],
+    "related": [
+      "kontinuum",
+      "ardeni",
+      "emilia-tryhard"
+    ]
+  },
+  {
+    "id": "ekipa-zejscia",
+    "title": "Ekipa zejścia",
+    "category": "team",
+    "canonStatus": "canon",
+    "summary": "Zespół schodzący w S1 na Poziom Dolny: Monika, Rusty, Mossby, Summer, Elias i Nervous.",
+    "description": "Ekipa zejścia łączy odpowiedzialność HUD, mechanikę, pamięć biologiczną, botanikę, słuchanie przestrzeni i procedury bezpieczeństwa.",
+    "rules": [
+      "Nie gubić żadnej osoby z podstawowej ekipy.",
+      "Nervous odpowiada za procedury, nie akustykę.",
+      "Mossby odpowiada za rośliny i archiwa, nie funkcje kamerdynerskie."
+    ],
+    "related": [
+      "monika",
+      "rusty",
+      "mossby",
+      "summer-bloom",
+      "elias-rowe",
+      "nervous",
+      "poziom-dolny"
+    ]
+  },
+  {
+    "id": "wystawa",
+    "title": "Wielka Wystawa Kontinuum",
+    "category": "culture",
+    "canonStatus": "canon",
+    "summary": "Wydarzenie kulturowe, które w S1 staje się współczesnym gestem aktywacji miasta.",
+    "description": "Wystawa nie jest przyczyną incydentu. Jej trasa, układ i obecność ludzi trafiają w dawny rytm Starego Systemu.",
+    "rules": [
+      "Kultura może aktywować pamięć miasta przez powtarzalne trasy i powroty.",
+      "Nie robić z Wystawy rytuału.",
+      "Mirelle pilnuje ekspozycji, nie mistycyzmu."
+    ],
+    "related": [
+      "gablota",
+      "oddech-brzegu",
+      "ekipa-zejscia"
+    ]
+  },
+  {
+    "id": "pamiec-glebi",
+    "title": "Pamięć Głębi",
+    "category": "season-2",
+    "canonStatus": "working",
+    "summary": "Robocza klasyfikacja większej, starszej warstwy pamięci związanej z głębinami wokół Kontinuum.",
+    "description": "Pamięć Głębi działa przez wodę, ciśnienie, minerały, bioluminescencję, geotermię, akustykę i zachowanie organizmów. Nie jest mistyczną energią.",
+    "rules": [
+      "Nie używać jako wyjaśnienia magicznego.",
+      "Traktować jako system środowiskowo-inżynieryjny.",
+      "Pozostawić część odpowiedzi otwartą dla Sezonu 2."
+    ],
+    "related": [
+      "glebiny",
+      "brine",
+      "wypietrzenie-wulkaniczne"
+    ]
+  },
+  {
+    "id": "radio-kontinuum",
+    "title": "Radio Kontinuum",
+    "category": "culture",
+    "canonStatus": "canon",
+    "summary": "Głos społeczny miasta, związany z Thomasem Cnappikiem i Cristiną Szczytówną.",
+    "description": "Radio Kontinuum przetwarza wydarzenia miasta na kroniki, komentarz i kulturę codzienności. Thomas buduje patos, Cristina go kontroluje.",
+    "rules": [
+      "Thomas nie jest krytykiem filmowym.",
+      "Cristina jest żoną Thomasa i zachowuje nazwisko Szczytówna.",
+      "Radio wzmacnia społeczne echo, nie tworzy dowodów."
+    ],
+    "related": [
+      "thomas-cnappic",
+      "cristina-szczytowna",
+      "kontinuum"
+    ]
+  },
+  {
+    "id": "akustyka",
+    "title": "Akustyka Kontinuum",
+    "category": "science",
+    "canonStatus": "canon",
+    "summary": "Warstwa badania dźwięku, rytmu i echa przestrzeni miasta.",
+    "description": "Akustyka w Kontinuum jest metodą pomiaru i słuchania przestrzeni. Cedric analizuje dźwięki, a Elias słyszy warstwy i kierunki.",
+    "rules": [
+      "Nie mylić analizy akustycznej z mistycyzmem.",
+      "Cedric analizuje dźwięk technicznie.",
+      "Elias słyszy przestrzeń, ale nie jest magicznym medium."
+    ],
+    "related": [
+      "cedric-rowe",
+      "elias-rowe",
+      "poziom-dolny"
+    ]
+  }
+]

@@ -1,0 +1,701 @@
+[
+  {
+    "id": "imported-001-a-clean-minimalist-ui-desktop-style-wall",
+    "title": "Minimalistyczna tapeta interfejsu HUD",
+    "category": "hud",
+    "src": "/concept-art/imported/a-clean-minimalist-ui-desktop-style-wallpaper-int.png",
+    "thumbnail": "/concept-art/imported/a-clean-minimalist-ui-desktop-style-wallpaper-int.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_clean_minimalist_ui_desktop_style_wallpaper_int.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_clean_minimalist_ui_desktop_style_wallpaper_int.png"
+  },
+  {
+    "id": "imported-002-a-colorful-celebratory-ui-splash-illustr",
+    "title": "Kolorowa plansza startowa HUD",
+    "category": "hud",
+    "src": "/concept-art/imported/a-colorful-celebratory-ui-splash-illustration-sce.png",
+    "thumbnail": "/concept-art/imported/a-colorful-celebratory-ui-splash-illustration-sce.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_colorful_celebratory_ui_splash_illustration_sce.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_colorful_celebratory_ui_splash_illustration_sce.png"
+  },
+  {
+    "id": "imported-003-a-dark-cozy-hud-dashboard-ui-fantasy-sys",
+    "title": "Ciemny, przytulny dashboard HUD",
+    "category": "hud",
+    "src": "/concept-art/imported/a-dark-cozy-hud-dashboard-ui-fantasy-system-in.png",
+    "thumbnail": "/concept-art/imported/a-dark-cozy-hud-dashboard-ui-fantasy-system-in.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_dark_cozy_hud_dashboard_ui_fantasy_system_in.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_dark_cozy_hud_dashboard_ui_fantasy_system_in.png",
+    "heroRoles": [
+      "hud"
+    ],
+    "selectedHero": true,
+    "heroNote": "Grafika systemowa do modułów technicznych, statusów i raportów HUD."
+  },
+  {
+    "id": "imported-004-a-detailed-cinematic-concept-art-poster-",
+    "title": "Plakat koncepcyjny Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-detailed-cinematic-concept-art-poster-environm.png",
+    "thumbnail": "/concept-art/imported/a-detailed-cinematic-concept-art-poster-environm.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_detailed_cinematic_concept_art_poster_environm.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_detailed_cinematic_concept_art_poster_environm.png",
+    "heroRoles": [
+      "home"
+    ],
+    "selectedHero": true,
+    "heroNote": "Główna grafika wejściowa aplikacji. Wybrana za zgodność z atmosferą HUD miasta i Art Déco retrofuture."
+  },
+  {
+    "id": "imported-005-a-detailed-poster-infographic-style-desi",
+    "title": "Infografika Art Déco Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-detailed-poster-infographic-style-design-art-de.png",
+    "thumbnail": "/concept-art/imported/a-detailed-poster-infographic-style-design-art-de.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_detailed_poster_infographic_style_design_art_de.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_detailed_poster_infographic_style_design_art_de.png"
+  },
+  {
+    "id": "imported-006-a-high-detail-art-deco-emblem-crest-post",
+    "title": "Herb Art Déco Kontinuum",
+    "category": "symbols",
+    "src": "/concept-art/imported/a-high-detail-art-deco-emblem-crest-poster-design.png",
+    "thumbnail": "/concept-art/imported/a-high-detail-art-deco-emblem-crest-poster-design.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_high_detail_art_deco_emblem_crest_poster_design.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_high_detail_art_deco_emblem_crest_poster_design.png"
+  },
+  {
+    "id": "imported-007-a-highly-detailed-cinematic-concept-art-",
+    "title": "Infografika świata Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-highly-detailed-cinematic-concept-art-infogra.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-cinematic-concept-art-infogra.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_cinematic_concept_art_infogra.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_highly_detailed_cinematic_concept_art_infogra.png"
+  },
+  {
+    "id": "imported-008-a-highly-detailed-graphic-design-emblem-",
+    "title": "Emblemat graficzny Kontinuum",
+    "category": "symbols",
+    "src": "/concept-art/imported/a-highly-detailed-graphic-design-emblem-poster.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-graphic-design-emblem-poster.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_graphic_design_emblem_poster.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_highly_detailed_graphic_design_emblem_poster.png"
+  },
+  {
+    "id": "imported-009-a-highly-detailed-illustrated-infographi",
+    "title": "Ilustrowana plansza lore Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-highly-detailed-illustrated-infographic-poster-l.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-illustrated-infographic-poster-l.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_illustrated_infographic_poster_l.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_highly_detailed_illustrated_infographic_poster_l.png"
+  },
+  {
+    "id": "imported-010-a-highly-detailed-ornate-infographic-pos",
+    "title": "Ornamentalna plansza gry Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-highly-detailed-ornate-infographic-poster-gam.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-ornate-infographic-poster-gam.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_ornate_infographic_poster_gam.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_highly_detailed_ornate_infographic_poster_gam.png"
+  },
+  {
+    "id": "imported-011-a-highly-detailed-ornate-infographic-pos",
+    "title": "Ornamentalny układ sezonu",
+    "category": "concept",
+    "src": "/concept-art/imported/a-highly-detailed-ornate-infographic-poster-layou.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-ornate-infographic-poster-layou.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_ornate_infographic_poster_layou.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_highly_detailed_ornate_infographic_poster_layou.png",
+    "heroRoles": [
+      "timeline"
+    ],
+    "selectedHero": true,
+    "heroNote": "Grafika wspierająca oś sezonu i układ raportowy odcinków."
+  },
+  {
+    "id": "imported-012-a-highly-detailed-panoramic-illustrated-",
+    "title": "Panoramiczna mapa miasta",
+    "category": "city",
+    "src": "/concept-art/imported/a-highly-detailed-panoramic-illustrated-map-poster.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-panoramic-illustrated-map-poster.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_panoramic_illustrated_map_poster.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_highly_detailed_panoramic_illustrated_map_poster.png",
+    "heroRoles": [
+      "city"
+    ],
+    "selectedHero": true,
+    "heroNote": "Hero asset miasta na potrzeby późniejszej mapy i ekranu Kontinuum."
+  },
+  {
+    "id": "imported-013-a-highly-detailed-richly-illustrated-sce",
+    "title": "Scena Wisterii — koncept",
+    "category": "concept",
+    "src": "/concept-art/imported/a-highly-detailed-richly-illustrated-scene-of-a-v.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-richly-illustrated-scene-of-a-v.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_richly_illustrated_scene_of_a_v.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_highly_detailed_richly_illustrated_scene_of_a_v.png"
+  },
+  {
+    "id": "imported-014-a-highly-detailed-ui-concept-screenshot-",
+    "title": "Screenshot interfejsu HUD",
+    "category": "hud",
+    "src": "/concept-art/imported/a-highly-detailed-ui-concept-screenshot-dashboar.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-ui-concept-screenshot-dashboar.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_ui_concept_screenshot_dashboar.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_highly_detailed_ui_concept_screenshot_dashboar.png"
+  },
+  {
+    "id": "imported-015-a-richly-detailed-cinematic-illustrated-",
+    "title": "Plakat miasta Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-richly-detailed-cinematic-illustrated-poster.png",
+    "thumbnail": "/concept-art/imported/a-richly-detailed-cinematic-illustrated-poster.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_richly_detailed_cinematic_illustrated_poster.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_richly_detailed_cinematic_illustrated_poster.png"
+  },
+  {
+    "id": "imported-016-a-richly-detailed-cinematic-sci-fi-contr",
+    "title": "Sterownia retrofuturystyczna",
+    "category": "hud",
+    "src": "/concept-art/imported/a-richly-detailed-cinematic-sci-fi-control-room.png",
+    "thumbnail": "/concept-art/imported/a-richly-detailed-cinematic-sci-fi-control-room.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_richly_detailed_cinematic_sci_fi_control_room.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_richly_detailed_cinematic_sci_fi_control_room.png"
+  },
+  {
+    "id": "imported-017-a-richly-detailed-fantasy-retro-victoria",
+    "title": "Port głębinowy — inspiracja wizualna",
+    "category": "depths",
+    "src": "/concept-art/imported/a-richly-detailed-fantasy-retro-victorian-fishing.png",
+    "thumbnail": "/concept-art/imported/a-richly-detailed-fantasy-retro-victorian-fishing.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_richly_detailed_fantasy_retro_victorian_fishing.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_richly_detailed_fantasy_retro_victorian_fishing.png"
+  },
+  {
+    "id": "imported-018-a-vast-cinematic-sci-fi-landscape-scene-",
+    "title": "Pejzaż miasta nad głębiną",
+    "category": "city",
+    "src": "/concept-art/imported/a-vast-cinematic-sci-fi-landscape-scene-viewed-fr.png",
+    "thumbnail": "/concept-art/imported/a-vast-cinematic-sci-fi-landscape-scene-viewed-fr.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_vast_cinematic_sci_fi_landscape_scene_viewed_fr.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_vast_cinematic_sci_fi_landscape_scene_viewed_fr.png"
+  },
+  {
+    "id": "imported-019-a-vintage-retro-futuristic-poster-infogr",
+    "title": "Infografika Wisterii",
+    "category": "concept",
+    "src": "/concept-art/imported/a-vintage-retro-futuristic-poster-infographic-desi.png",
+    "thumbnail": "/concept-art/imported/a-vintage-retro-futuristic-poster-infographic-desi.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_vintage_retro_futuristic_poster_infographic_desi.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_vintage_retro_futuristic_poster_infographic_desi.png",
+    "heroRoles": [
+      "archive"
+    ],
+    "selectedHero": true,
+    "heroNote": "Hero asset dla archiwum Sezonu 1 i incydentu Wisterii."
+  },
+  {
+    "id": "imported-020-a-wide-cinematic-pixel-art-voxel-inspire",
+    "title": "Krajobraz voxelowy Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-wide-cinematic-pixel-art-voxel-inspired-land.png",
+    "thumbnail": "/concept-art/imported/a-wide-cinematic-pixel-art-voxel-inspired-land.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_wide_cinematic_pixel_art_voxel_inspired_land.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_wide_cinematic_pixel_art_voxel_inspired_land.png"
+  },
+  {
+    "id": "imported-021-a-wide-cinematic-sci-fi-fantasy-poster-i",
+    "title": "Plakat eksploracyjny Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-wide-cinematic-sci-fi-fantasy-poster-infographi.png",
+    "thumbnail": "/concept-art/imported/a-wide-cinematic-sci-fi-fantasy-poster-infographi.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_wide_cinematic_sci_fi_fantasy_poster_infographi.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_wide_cinematic_sci_fi_fantasy_poster_infographi.png"
+  },
+  {
+    "id": "imported-022-a-wide-highly-detailed-concept-art-infog",
+    "title": "Infografika lokacji Kontinuum",
+    "category": "concept",
+    "src": "/concept-art/imported/a-wide-highly-detailed-concept-art-infographic.png",
+    "thumbnail": "/concept-art/imported/a-wide-highly-detailed-concept-art-infographic.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_wide_highly_detailed_concept_art_infographic.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_wide_highly_detailed_concept_art_infographic.png"
+  },
+  {
+    "id": "imported-023-a-wide-highly-detailed-fantasy-steampunk",
+    "title": "Plansza steampunkowa świata",
+    "category": "concept",
+    "src": "/concept-art/imported/a-wide-highly-detailed-fantasy-steampunk-like-inf.png",
+    "thumbnail": "/concept-art/imported/a-wide-highly-detailed-fantasy-steampunk-like-inf.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_wide_highly_detailed_fantasy_steampunk_like_inf.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_wide_highly_detailed_fantasy_steampunk_like_inf.png"
+  },
+  {
+    "id": "imported-024-a-wide-panoramic-ultra-detailed-fantasy-",
+    "title": "Panorama miasta i wybrzeża",
+    "category": "city",
+    "src": "/concept-art/imported/a-wide-panoramic-ultra-detailed-fantasy-sci-fi-c.png",
+    "thumbnail": "/concept-art/imported/a-wide-panoramic-ultra-detailed-fantasy-sci-fi-c.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_wide_panoramic_ultra_detailed_fantasy_sci_fi_c.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_wide_panoramic_ultra_detailed_fantasy_sci_fi_c.png"
+  },
+  {
+    "id": "imported-025-a-wide-richly-detailed-concept-art-illus",
+    "title": "Ilustracja koncepcyjna świata",
+    "category": "concept",
+    "src": "/concept-art/imported/a-wide-richly-detailed-concept-art-illustration-p.png",
+    "thumbnail": "/concept-art/imported/a-wide-richly-detailed-concept-art-illustration-p.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_wide_richly_detailed_concept_art_illustration_p.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_wide_richly_detailed_concept_art_illustration_p.png"
+  },
+  {
+    "id": "imported-026-a-wide-ultra-detailed-cinematic-concept-",
+    "title": "Materiał koncepcyjny miasta",
+    "category": "concept",
+    "src": "/concept-art/imported/a-wide-ultra-detailed-cinematic-concept-art-mat.png",
+    "thumbnail": "/concept-art/imported/a-wide-ultra-detailed-cinematic-concept-art-mat.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_wide_ultra_detailed_cinematic_concept_art_mat.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_wide_ultra_detailed_cinematic_concept_art_mat.png"
+  },
+  {
+    "id": "imported-027-a-widescreen-dark-themed-user-interface-",
+    "title": "Ciemny interfejs użytkownika HUD",
+    "category": "hud",
+    "src": "/concept-art/imported/a-widescreen-dark-themed-user-interface-concept.png",
+    "thumbnail": "/concept-art/imported/a-widescreen-dark-themed-user-interface-concept.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_widescreen_dark_themed_user_interface_concept.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/a_widescreen_dark_themed_user_interface_concept.png"
+  },
+  {
+    "id": "imported-028-ciepa-pracownia-z-futurystycznym-monitor",
+    "title": "Ciepła pracownia z futurystycznym monitorem",
+    "category": "hud",
+    "src": "/concept-art/imported/ciepa-pracownia-z-futurystycznym-monitorem.png",
+    "thumbnail": "/concept-art/imported/ciepa-pracownia-z-futurystycznym-monitorem.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: ciepła_pracownia_z_futurystycznym_monitorem.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/ciepła_pracownia_z_futurystycznym_monitorem.png",
+    "heroRoles": [
+      "monika"
+    ],
+    "selectedHero": true,
+    "heroNote": "Najbliższa aktualnie grafika operatorsko-pracowniana dla osi Moniki. Nie jest finalnym portretem postaci."
+  },
+  {
+    "id": "imported-029-elegancki-salon-steampunkowy-z-psem",
+    "title": "Elegancki salon steampunkowy z psem",
+    "category": "locations",
+    "src": "/concept-art/imported/elegancki-salon-steampunkowy-z-psem.png",
+    "thumbnail": "/concept-art/imported/elegancki-salon-steampunkowy-z-psem.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: elegancki_salon_steampunkowy_z_psem.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/elegancki_salon_steampunkowy_z_psem.png"
+  },
+  {
+    "id": "imported-030-interfejs-diagnostyczny-w-steampunkowym-",
+    "title": "Interfejs diagnostyczny w stylu steampunkowym",
+    "category": "hud",
+    "src": "/concept-art/imported/interfejs-diagnostyczny-w-steampunkowym-stylu.png",
+    "thumbnail": "/concept-art/imported/interfejs-diagnostyczny-w-steampunkowym-stylu.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: interfejs_diagnostyczny_w_steampunkowym_stylu.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/interfejs_diagnostyczny_w_steampunkowym_stylu.png"
+  },
+  {
+    "id": "imported-031-kontinuum-miasto-wsrod-wodospadow",
+    "title": "Kontinuum wśród wodospadów",
+    "category": "depths",
+    "src": "/concept-art/imported/kontinuum-miasto-wsrod-wodospadow.png",
+    "thumbnail": "/concept-art/imported/kontinuum-miasto-wsrod-wodospadow.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: kontinuum_miasto_wśród_wodospadów.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/kontinuum_miasto_wśród_wodospadów.png"
+  },
+  {
+    "id": "imported-032-kopalnia-artefaktow-w-kontinuum",
+    "title": "Kopalnia struktur Ardenów w Kontinuum",
+    "category": "arden",
+    "src": "/concept-art/imported/kopalnia-artefaktow-w-kontinuum.png",
+    "thumbnail": "/concept-art/imported/kopalnia-artefaktow-w-kontinuum.png",
+    "canonStatus": "inspiration",
+    "description": "Wizualna inspiracja dla mineralno-inżynieryjnych struktur Ardenów i Poziomu Dolnego.",
+    "canonNote": "Materiał inspiracyjny po korekcie treści: nie wprowadza do kanonu magii, okultyzmu ani ezoteryki; traktować wyłącznie jako nastrój, kompozycję lub kolor.",
+    "sourceFile": "grafiki/kopalnia_artefaktów_w_kontinuum.png",
+    "heroRoles": [
+      "arden"
+    ],
+    "selectedHero": true,
+    "heroNote": "Materiał dla Poziomu Dolnego i dziedzictwa Ardenów. Interpretować techniczno-mineralnie, bez magii."
+  },
+  {
+    "id": "imported-033-kosmiczna-przybrzezna-metropolia-noca",
+    "title": "Przybrzeżna metropolia nocą",
+    "category": "depths",
+    "src": "/concept-art/imported/kosmiczna-przybrzezna-metropolia-noca.png",
+    "thumbnail": "/concept-art/imported/kosmiczna-przybrzezna-metropolia-noca.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: kosmiczna_przybrzeżna_metropolia_nocą.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/kosmiczna_przybrzeżna_metropolia_nocą.png",
+    "heroRoles": [
+      "depths"
+    ],
+    "selectedHero": true,
+    "heroNote": "Hero asset dla Sezonu 2: Głębiny, oceanicznej skali i nasłuchu."
+  },
+  {
+    "id": "imported-034-kosmiczny-port-w-swietle-zmierzchu",
+    "title": "Port w świetle zmierzchu",
+    "category": "depths",
+    "src": "/concept-art/imported/kosmiczny-port-w-swietle-zmierzchu.png",
+    "thumbnail": "/concept-art/imported/kosmiczny-port-w-swietle-zmierzchu.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: kosmiczny_port_w_świetle_zmierzchu.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/kosmiczny_port_w_świetle_zmierzchu.png"
+  },
+  {
+    "id": "imported-035-kroniki-lady-hudington-wieczor-peen-taje",
+    "title": "Kroniki Lady HUDington — wieczór tajemnicy",
+    "category": "hud",
+    "src": "/concept-art/imported/kroniki-lady-hudington-wieczor-peen-tajemnic.png",
+    "thumbnail": "/concept-art/imported/kroniki-lady-hudington-wieczor-peen-tajemnic.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: kroniki_lady_hudington_wieczór_pełen_tajemnic.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/kroniki_lady_hudington_wieczór_pełen_tajemnic.png"
+  },
+  {
+    "id": "imported-036-krysztaowe-groty-i-kapliczki",
+    "title": "Kryształowe groty i komory mineralne",
+    "category": "arden",
+    "src": "/concept-art/imported/krysztaowe-groty-i-kapliczki.png",
+    "thumbnail": "/concept-art/imported/krysztaowe-groty-i-kapliczki.png",
+    "canonStatus": "inspiration",
+    "description": "Zaimportowana grafika z paczki Kontinuum: kryształowe_groty_i_kapliczki.png",
+    "canonNote": "Materiał inspiracyjny po korekcie treści: nie wprowadza do kanonu magii, okultyzmu ani ezoteryki; traktować wyłącznie jako nastrój, kompozycję lub kolor.",
+    "sourceFile": "grafiki/kryształowe_groty_i_kapliczki.png"
+  },
+  {
+    "id": "imported-037-lasotora-magic-in-bioluminescent-light",
+    "title": "Lasotra w bioluminescencyjnym świetle",
+    "category": "arden",
+    "src": "/concept-art/imported/lasotora-magic-in-bioluminescent-light.png",
+    "thumbnail": "/concept-art/imported/lasotora-magic-in-bioluminescent-light.png",
+    "canonStatus": "inspiration",
+    "description": "Inspiracja dla Lasotry i bioluminescencji; źródłowe skojarzenie magiczne nie jest kanoniczne.",
+    "canonNote": "Materiał inspiracyjny po korekcie treści: nie wprowadza do kanonu magii, okultyzmu ani ezoteryki; traktować wyłącznie jako nastrój, kompozycję lub kolor.",
+    "sourceFile": "grafiki/lasotora_magic_in_bioluminescent_light.png"
+  },
+  {
+    "id": "imported-038-magiczny-port-z-morska-istota",
+    "title": "Port głębinowy z morską istotą",
+    "category": "depths",
+    "src": "/concept-art/imported/magiczny-port-z-morska-istota.png",
+    "thumbnail": "/concept-art/imported/magiczny-port-z-morska-istota.png",
+    "canonStatus": "inspiration",
+    "description": "Inspiracja dla portu głębinowego i obecności morskiego świadka; bez magii w kanonie.",
+    "canonNote": "Materiał inspiracyjny po korekcie treści: nie wprowadza do kanonu magii, okultyzmu ani ezoteryki; traktować wyłącznie jako nastrój, kompozycję lub kolor.",
+    "sourceFile": "grafiki/magiczny_port_z_morską_istotą.png",
+    "heroRoles": [
+      "brine"
+    ],
+    "selectedHero": true,
+    "heroNote": "Inspiracja wizualna dla morskiego świadka. Nazwa źródłowa zawiera magiczny język, więc asset pozostaje inspiracyjny, niekanoniczny."
+  },
+  {
+    "id": "imported-039-miasto-wisterii-sezon-1",
+    "title": "Wisteria — Sezon 1",
+    "category": "wisteria-express",
+    "src": "/concept-art/imported/miasto-wisterii-sezon-1.png",
+    "thumbnail": "/concept-art/imported/miasto-wisterii-sezon-1.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: miasto_wisterii_sezon_1.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/miasto_wisterii_sezon_1.png",
+    "heroRoles": [
+      "wisteria"
+    ],
+    "selectedHero": true,
+    "heroNote": "Grafika sezonowa dla Wisteria Express i odcinków S1."
+  },
+  {
+    "id": "imported-040-nocny-port-steampunk-w-blasku-ksiezyca",
+    "title": "Nocny port w blasku księżyca",
+    "category": "depths",
+    "src": "/concept-art/imported/nocny-port-steampunk-w-blasku-ksiezyca.png",
+    "thumbnail": "/concept-art/imported/nocny-port-steampunk-w-blasku-ksiezyca.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: nocny_port_steampunk_w_blasku_księżyca.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/nocny_port_steampunk_w_blasku_księżyca.png"
+  },
+  {
+    "id": "imported-041-oaza-sonca-na-tle-bazaru",
+    "title": "Oaza słońca przy bazarze",
+    "category": "locations",
+    "src": "/concept-art/imported/oaza-sonca-na-tle-bazaru.png",
+    "thumbnail": "/concept-art/imported/oaza-sonca-na-tle-bazaru.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: oaza_słońca_na_tle_bazaru.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/oaza_słońca_na_tle_bazaru.png"
+  },
+  {
+    "id": "imported-042-paac-zaslubin-w-kontinium",
+    "title": "Pałac zaślubin w Kontinuum",
+    "category": "locations",
+    "src": "/concept-art/imported/paac-zaslubin-w-kontinium.png",
+    "thumbnail": "/concept-art/imported/paac-zaslubin-w-kontinium.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: pałac_zaślubin_w_kontinium.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/pałac_zaślubin_w_kontinium.png"
+  },
+  {
+    "id": "imported-043-salony-arcade-na-plazy-o-zmierzchu",
+    "title": "Salony arcade na plaży o zmierzchu",
+    "category": "locations",
+    "src": "/concept-art/imported/salony-arcade-na-plazy-o-zmierzchu.png",
+    "thumbnail": "/concept-art/imported/salony-arcade-na-plazy-o-zmierzchu.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: salony_arcade_na_plaży_o_zmierzchu.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/salony_arcade_na_plaży_o_zmierzchu.png"
+  },
+  {
+    "id": "imported-044-sklep-wedkarski-przy-przystani",
+    "title": "Sklep wędkarski przy przystani",
+    "category": "depths",
+    "src": "/concept-art/imported/sklep-wedkarski-przy-przystani.png",
+    "thumbnail": "/concept-art/imported/sklep-wedkarski-przy-przystani.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: sklep_wędkarski_przy_przystani.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/sklep_wędkarski_przy_przystani.png"
+  },
+  {
+    "id": "imported-045-steampunk-study-with-holographic-interfa",
+    "title": "Gabinet steampunkowy z holograficznym interfejsem",
+    "category": "hud",
+    "src": "/concept-art/imported/steampunk-study-with-holographic-interface.png",
+    "thumbnail": "/concept-art/imported/steampunk-study-with-holographic-interface.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: steampunk_study_with_holographic_interface.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/steampunk_study_with_holographic_interface.png"
+  },
+  {
+    "id": "imported-046-steampunkowy-salon-w-muzeum-z-nocnym-mia",
+    "title": "Salon muzealny z nocnym miastem",
+    "category": "locations",
+    "src": "/concept-art/imported/steampunkowy-salon-w-muzeum-z-nocnym-miastem.png",
+    "thumbnail": "/concept-art/imported/steampunkowy-salon-w-muzeum-z-nocnym-miastem.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: steampunkowy_salon_w_muzeum_z_nocnym_miastem.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/steampunkowy_salon_w_muzeum_z_nocnym_miastem.png"
+  },
+  {
+    "id": "imported-047-tiki-bar-nad-zatoka",
+    "title": "Tiki bar nad zatoką",
+    "category": "depths",
+    "src": "/concept-art/imported/tiki-bar-nad-zatoka.png",
+    "thumbnail": "/concept-art/imported/tiki-bar-nad-zatoka.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: tiki_bar_nad_zatoką.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/tiki_bar_nad_zatoką.png"
+  },
+  {
+    "id": "imported-048-tiki-patrol-na-nadmorskiej-promenadzie",
+    "title": "Tiki patrol na nadmorskiej promenadzie",
+    "category": "depths",
+    "src": "/concept-art/imported/tiki-patrol-na-nadmorskiej-promenadzie.png",
+    "thumbnail": "/concept-art/imported/tiki-patrol-na-nadmorskiej-promenadzie.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: tiki_patrol_na_nadmorskiej_promenadzie.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/tiki_patrol_na_nadmorskiej_promenadzie.png"
+  },
+  {
+    "id": "imported-049-tropikalny-bar-nadmorski-z-grami",
+    "title": "Tropikalny bar nadmorski z grami",
+    "category": "depths",
+    "src": "/concept-art/imported/tropikalny-bar-nadmorski-z-grami.png",
+    "thumbnail": "/concept-art/imported/tropikalny-bar-nadmorski-z-grami.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: tropikalny_bar_nadmorski_z_grami.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/tropikalny_bar_nadmorski_z_grami.png"
+  },
+  {
+    "id": "imported-050-ulica-pena-kwiatow-i-paryskich-smakow",
+    "title": "Ulica pełna kwiatów i paryskich smaków",
+    "category": "greenhouse",
+    "src": "/concept-art/imported/ulica-pena-kwiatow-i-paryskich-smakow.png",
+    "thumbnail": "/concept-art/imported/ulica-pena-kwiatow-i-paryskich-smakow.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: ulica_pełna_kwiatów_i_paryskich_smaków.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/ulica_pełna_kwiatów_i_paryskich_smaków.png"
+  },
+  {
+    "id": "imported-051-wide-cinematic-concept-art-infographic-p",
+    "title": "Infografika świata Kontinuum — plansza szeroka",
+    "category": "concept",
+    "src": "/concept-art/imported/wide-cinematic-concept-art-infographic-poster-of.png",
+    "thumbnail": "/concept-art/imported/wide-cinematic-concept-art-infographic-poster-of.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: wide_cinematic_concept_art_infographic_poster_of.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/wide_cinematic_concept_art_infographic_poster_of.png"
+  },
+  {
+    "id": "imported-052-wielka-wystawa-kontinuum-nad-morzem",
+    "title": "Wielka Wystawa Kontinuum nad morzem",
+    "category": "locations",
+    "src": "/concept-art/imported/wielka-wystawa-kontinuum-nad-morzem.png",
+    "thumbnail": "/concept-art/imported/wielka-wystawa-kontinuum-nad-morzem.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: wielka_wystawa_kontinuum_nad_morzem.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/wielka_wystawa_kontinuum_nad_morzem.png"
+  },
+  {
+    "id": "imported-053-zaczarowana-wioska-nad-bagnem",
+    "title": "Osada nad bagnem — inspiracja lokacyjna",
+    "category": "locations",
+    "src": "/concept-art/imported/zaczarowana-wioska-nad-bagnem.png",
+    "thumbnail": "/concept-art/imported/zaczarowana-wioska-nad-bagnem.png",
+    "canonStatus": "inspiration",
+    "description": "Inspiracja dla osady bagiennej lub portowego obrzeża; nazwa źródłowa nie jest kanoniczna.",
+    "canonNote": "Materiał inspiracyjny po korekcie treści: nie wprowadza do kanonu magii, okultyzmu ani ezoteryki; traktować wyłącznie jako nastrój, kompozycję lub kolor.",
+    "sourceFile": "grafiki/zaczarowana_wioska_nad_bagnem.png"
+  },
+  {
+    "id": "imported-054-znak-hud-kontinuum-art-deco-elegancja",
+    "title": "Znak HUD Kontinuum — elegancja Art Déco",
+    "category": "hud",
+    "src": "/concept-art/imported/znak-hud-kontinuum-art-deco-elegancja.png",
+    "thumbnail": "/concept-art/imported/znak-hud-kontinuum-art-deco-elegancja.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: znak_hud_kontinuum_art_deco_elegancja.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/znak_hud_kontinuum_art_deco_elegancja.png"
+  },
+  {
+    "id": "imported-055-znak-swiata-kontinuum",
+    "title": "Znak świata Kontinuum",
+    "category": "symbols",
+    "src": "/concept-art/imported/znak-swiata-kontinuum.png",
+    "thumbnail": "/concept-art/imported/znak-swiata-kontinuum.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: znak_świata_kontinuum.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/znak_świata_kontinuum.png"
+  },
+  {
+    "id": "imported-056-zote-godziny-w-ogrodowym-miescie",
+    "title": "Złote godziny w ogrodowym mieście",
+    "category": "greenhouse",
+    "src": "/concept-art/imported/zote-godziny-w-ogrodowym-miescie.png",
+    "thumbnail": "/concept-art/imported/zote-godziny-w-ogrodowym-miescie.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: złote_godziny_w_ogrodowym_mieście.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/złote_godziny_w_ogrodowym_mieście.png"
+  },
+  {
+    "id": "imported-057-zote-miasto-przy-gwiezdnym-brzegu",
+    "title": "Złote miasto przy gwiezdnym brzegu",
+    "category": "city",
+    "src": "/concept-art/imported/zote-miasto-przy-gwiezdnym-brzegu.png",
+    "thumbnail": "/concept-art/imported/zote-miasto-przy-gwiezdnym-brzegu.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: złote_miasto_przy_gwiezdnym_brzegu.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "grafiki/złote_miasto_przy_gwiezdnym_brzegu.png"
+  },
+  {
+    "id": "imported-058-a-highly-detailed-cinematic-fantasy-stea",
+    "title": "Plakat steampunkowy miasta — wariant 2",
+    "category": "concept",
+    "src": "/concept-art/imported/a-highly-detailed-cinematic-fantasy-steampunk-sci-2.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-cinematic-fantasy-steampunk-sci-2.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_cinematic_fantasy_steampunk_sci_2.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "ghostwriter_generated/a_highly_detailed_cinematic_fantasy_steampunk_sci_2.png"
+  },
+  {
+    "id": "imported-059-a-highly-detailed-cinematic-poster-like-",
+    "title": "Ilustracja posterowa miasta — wariant 1",
+    "category": "concept",
+    "src": "/concept-art/imported/a-highly-detailed-cinematic-poster-like-illustrat-1.png",
+    "thumbnail": "/concept-art/imported/a-highly-detailed-cinematic-poster-like-illustrat-1.png",
+    "canonStatus": "candidate",
+    "description": "Zaimportowana grafika z paczki Kontinuum: a_highly_detailed_cinematic_poster_like_illustrat_1.png",
+    "canonNote": "Materiał wizualny wspiera klimat i nawigację. Teksty, detale i kompozycje na grafice nie nadpisują kanonu.",
+    "sourceFile": "ghostwriter_generated/a_highly_detailed_cinematic_poster_like_illustrat_1.png"
+  }
+]

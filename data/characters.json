@@ -1,0 +1,374 @@
+[
+  {
+    "id": "monika",
+    "name": "Monika",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Administratorka HUD i założycielka współczesnego Kontinuum",
+    "shortDescription": "Główna postać osi HUD. Odpowiada za system, porządek, decyzje i zdrowy rozsądek miasta.",
+    "hudStatus": {
+      "unit": "MONIKA",
+      "role": "ADMINISTRATORKA HUD I ZAŁOŻYCIELKA WSPÓŁCZESNEGO KONTINUUM",
+      "status": "AKTYWNA",
+      "note": "NIE PODAWAĆ JAZZU"
+    },
+    "canonRules": [
+      "Kocha rowery.",
+      "Nie znosi jazzu.",
+      "Zaczyna tańczyć od około 150 BPM.",
+      "Piżą: definicja odmowa dostępu."
+    ],
+    "quotes": [
+      "Znowu mam udar.",
+      "Spłoń!",
+      "Znowu piżą."
+    ],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/monika-01.png"
+  },
+  {
+    "id": "hud",
+    "name": "HUD",
+    "type": "system",
+    "canonStatus": "canon",
+    "role": "System miasta i quasi-bohater",
+    "shortDescription": "Po finale S1 HUD jest zmieniony, dostrojony i zdolny do nasłuchiwania warstw, ale nie jest wszechwiedzący.",
+    "hudStatus": {
+      "unit": "HUD",
+      "role": "SYSTEM MIASTA I QUASI-BOHATER",
+      "status": "NASŁUCH WARSTW AKTYWNY",
+      "note": "NIE WIEM JESZCZE JEST POPRAWNĄ ODPOWIEDZIĄ"
+    },
+    "canonRules": [
+      "Nie jest wszechwiedzący.",
+      "Został usłyszany i dostrojony.",
+      "Po S1 potrafi nasłuchiwać warstw."
+    ],
+    "quotes": [
+      "Nie obudziłem się. Zostałem usłyszany.",
+      "NASŁUCHUJĘ.",
+      "ODPOWIEDZIANO."
+    ],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/hud-01.png"
+  },
+  {
+    "id": "nervous",
+    "name": "Nervous",
+    "type": "robot",
+    "canonStatus": "canon",
+    "role": "Osobisty kamerdyner-robot Moniki",
+    "shortDescription": "Znerwicowany pedant, pilnujący pucharu, okularów, procedur i godności powierzchni.",
+    "hudStatus": {
+      "unit": "NERVOUS",
+      "role": "OSOBISTY KAMERDYNER-ROBOT MONIKI",
+      "status": "AKTYWNY",
+      "note": "NIE MYLIĆ Z CEDRICEM ROWE"
+    },
+    "canonRules": [
+      "Centrum jego świata to Monika i porządek.",
+      "Nie jest analitykiem akustycznym.",
+      "Nie jest Cedricem."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/nervous-01.png"
+  },
+  {
+    "id": "mossby",
+    "name": "Mossby",
+    "type": "robot",
+    "canonStatus": "canon",
+    "role": "Robot szklarniowo-archiwalny",
+    "shortDescription": "Związany z roślinami, archiwami, pamięcią biologiczną, hydroponiką i Lasotrą. Buja się w Summer Bloom.",
+    "hudStatus": {
+      "unit": "MOSSBY",
+      "role": "ROBOT SZKLARNIOWO-ARCHIWALNY",
+      "status": "AKTYWNY",
+      "note": "NIE MYLIĆ Z NERVOUS"
+    },
+    "canonRules": [
+      "Rośliny i archiwa.",
+      "Pamięć biologiczna.",
+      "Wątek z Summer jest ciepły i delikatny."
+    ],
+    "quotes": [
+      "Drzewo tej wielkości nie rośnie w miejscu. Ono negocjuje z geologią."
+    ],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/mossby-01.png"
+  },
+  {
+    "id": "summer-bloom",
+    "name": "Summer Bloom",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Botanika, rośliny, hydroponika i rytm życia",
+    "shortDescription": "W S1 odkrywa, że rośliny pamiętają kierunek i rytm.",
+    "hudStatus": {
+      "unit": "SUMMER BLOOM",
+      "role": "BOTANIKA, ROŚLINY, HYDROPONIKA I RYTM ŻYCIA",
+      "status": "AKTYWNA",
+      "note": "POWIĄZANA Z MOSSBYM"
+    },
+    "canonRules": [
+      "Rozumie biologiczne rytmy miasta.",
+      "Wątek z Mossbym: troska, uważność, botaniczne gesty."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/summer-bloom-01.png"
+  },
+  {
+    "id": "rusty",
+    "name": "Rusty",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Technika terenowa i intuicja maszyn",
+    "shortDescription": "Człowiek z duszą warsztatu. Rozumie systemy po dźwięku, zapachu, wibracji i oporze materiału.",
+    "hudStatus": {
+      "unit": "RUSTY",
+      "role": "TECHNIKA TERENOWA I INTUICJA MASZYN",
+      "status": "AKTYWNY",
+      "note": "CZŁOWIEK, NIE ROBOT"
+    },
+    "canonRules": [
+      "Nie jest robotem.",
+      "Rozumie stare mechanizmy.",
+      "Ma intuicję maszyn i materiału."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/rusty-01.png"
+  },
+  {
+    "id": "elias-rowe",
+    "name": "Elias Rowe",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Dźwięk społeczny i słuchanie przestrzeni",
+    "shortDescription": "W S1 schodzi na Poziom Dolny, bo słyszy warstwy.",
+    "hudStatus": {
+      "unit": "ELIAS ROWE",
+      "role": "DŹWIĘK SPOŁECZNY I SŁUCHANIE PRZESTRZENI",
+      "status": "AKTYWNY",
+      "note": "SŁYSZY WARSTWY"
+    },
+    "canonRules": [
+      "Związany z dźwiękiem społecznym.",
+      "Słyszy przestrzeń i warstwy."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/elias-rowe-01.png"
+  },
+  {
+    "id": "cedric-rowe",
+    "name": "Cedric Rowe",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Akustyka, studio i analiza dźwięku",
+    "shortDescription": "Cedric analizuje dźwięki i rytmy. Nie mylić z Nervousem.",
+    "hudStatus": {
+      "unit": "CEDRIC ROWE",
+      "role": "AKUSTYKA, STUDIO I ANALIZA DŹWIĘKU",
+      "status": "AKTYWNY",
+      "note": "NIE MYLIĆ Z NERVOUS"
+    },
+    "canonRules": [
+      "Akustyka i analiza dźwięku.",
+      "Nie jest kamerdynerem Moniki."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/cedric-rowe-01.png"
+  },
+  {
+    "id": "celeste-arden",
+    "name": "Celeste Arden",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Architektura emocjonalna i przestrzeń",
+    "shortDescription": "W S1 odkrywa, że jej sposób projektowania może odpowiadać logice Starego Systemu. Nie jest winna i nie wiedziała wszystkiego.",
+    "hudStatus": {
+      "unit": "CELESTE ARDEN",
+      "role": "ARCHITEKTURA EMOCJONALNA I PRZESTRZEŃ",
+      "status": "AKTYWNA",
+      "note": "NIE CZYNIĆ WINNĄ ANI WYBRANĄ"
+    },
+    "canonRules": [
+      "Nie jest winna wydarzeniom S1.",
+      "Kluczowy trop: Arden była ostatnia, która słyszała kształt."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/celeste-arden-01.png"
+  },
+  {
+    "id": "emilia-tryhard",
+    "name": "Emilia Tryhard",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Pilotka aeroplanów",
+    "shortDescription": "W S1 odkrywa z góry, że miasto układa się w symbol.",
+    "hudStatus": {
+      "unit": "EMILIA TRYHARD",
+      "role": "PILOTKA AEROPLANÓW",
+      "status": "AKTYWNA",
+      "note": "WIDZI SKALĘ"
+    },
+    "canonRules": [
+      "Pilotka aeroplanów.",
+      "Daje perspektywę skali miasta."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/emilia-tryhard-01.png"
+  },
+  {
+    "id": "orion-vale",
+    "name": "Orion Vale",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Astronom",
+    "shortDescription": "W S1 łączy układ miasta z Vandrossem i Wrotami.",
+    "hudStatus": {
+      "unit": "ORION VALE",
+      "role": "ASTRONOM",
+      "status": "AKTYWNY",
+      "note": "ZGODNOŚCI ASTRONOMICZNE TO POMIAR, NIE MISTYKA"
+    },
+    "canonRules": [
+      "Łączy układy miasta z Vandrossem i osią Wrót.",
+      "Nie skręcać jego pracy w astrologię ani ezoterykę."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/orion-vale-01.png"
+  },
+  {
+    "id": "thomas-cnappic",
+    "name": "Thomas Cnappic",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Lektor Kronik i głos Radia",
+    "shortDescription": "Lektor i głos Kronik / Radia. Nie jest krytykiem filmowym.",
+    "hudStatus": {
+      "unit": "THOMAS CNAPPIC",
+      "role": "LEKTOR KRONIK I GŁOS RADIA",
+      "status": "AKTYWNY",
+      "note": "ŻONATY Z CRISTINĄ SZCZYTÓWNĄ"
+    },
+    "canonRules": [
+      "Nie jest krytykiem filmowym.",
+      "Jest mężem Cristiny Szczytówny."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/thomas-cnappic-01.png"
+  },
+  {
+    "id": "cristina-szczytowna",
+    "name": "Cristina Szczytówna",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Komentatorka kultury i kontra Thomasa",
+    "shortDescription": "Żona Thomasa. Zachowała nazwisko Szczytówna jako markę osobistą. Rozbraja patos celnymi ripostami.",
+    "hudStatus": {
+      "unit": "CRISTINA SZCZYTÓWNA",
+      "role": "KOMENTATORKA KULTURY I KONTRA THOMASA",
+      "status": "AKTYWNA",
+      "note": "NAZWISKO SZCZYTÓWNA POZOSTAJE"
+    },
+    "canonRules": [
+      "Jest żoną Thomasa.",
+      "Zachowała nazwisko Szczytówna jako markę osobistą.",
+      "Rozbraja patos."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/cristina-szczytowna-01.png"
+  },
+  {
+    "id": "percy",
+    "name": "Percy",
+    "type": "animal",
+    "canonStatus": "canon",
+    "role": "Jamnik",
+    "shortDescription": "Percy jest psem. Zasada absolutna: Percy pozostaje jamnikiem.",
+    "hudStatus": {
+      "unit": "PERCY",
+      "role": "JAMNIK",
+      "status": "PIES",
+      "note": "NIE ROBIĆ Z NIEGO CZŁOWIEKA, BIZNESMENA ANI MÓWIĄCEJ POSTACI"
+    },
+    "canonRules": [
+      "Percy jest psem.",
+      "Percy jest jamnikiem.",
+      "Nie mówi."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/percy-01.png"
+  },
+  {
+    "id": "garret",
+    "name": "Garret",
+    "type": "person",
+    "canonStatus": "canon",
+    "role": "Tajemniczy złodziej / miejski cień",
+    "shortDescription": "Nie jest prostym złoczyńcą. Zostawia tropy, nie wykłady. Nie uznaje list wejściowych.",
+    "hudStatus": {
+      "unit": "GARRET",
+      "role": "TAJEMNICZY ZŁODZIEJ / MIEJSKI CIEŃ",
+      "status": "NIEUCHWYTNY",
+      "note": "NIE ROBIĆ Z NIEGO WYKŁADOWCY"
+    },
+    "canonRules": [
+      "Nie jest prostym złoczyńcą.",
+      "Zostawia tropy, nie wykłady.",
+      "Nie uznaje list wejściowych."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/garret-01.png"
+  },
+  {
+    "id": "brine",
+    "name": "Brine",
+    "type": "animal",
+    "canonStatus": "canon",
+    "role": "Mały morski wąż i ważny świadek przejścia ku S2",
+    "shortDescription": "W finale S1 Brine płynie za odpowiedzią w stronę głębin.",
+    "hudStatus": {
+      "unit": "BRINE",
+      "role": "MAŁY MORSKI WĄŻ I WAŻNY ŚWIADEK PRZEJŚCIA KU S2",
+      "status": "W RUCHU",
+      "note": "NIE UCZŁOWIECZAĆ"
+    },
+    "canonRules": [
+      "Nie mówi.",
+      "Nie tłumaczy fabuły.",
+      "Jego zachowanie i trasy są ważnymi danymi."
+    ],
+    "quotes": [],
+    "relatedEpisodes": [],
+    "relatedCanon": [],
+    "image": "/concept-art/characters/brine-01.png"
+  }
+]

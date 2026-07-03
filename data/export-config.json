@@ -1,0 +1,28 @@
+{
+  "moduleId": "operator-package-export",
+  "moduleName": "Eksport pakietu operatorskiego HUD",
+  "version": "1.0.0-rc.3",
+  "intro": "Eksportuj lokalny pakiet operatorski: dane świata, odcinki, kanon, raporty, mapę relacji, zgłoszenia nieciągłości i notatki operatora.",
+  "storage": {
+    "bugReportsKey": "kontinuum-hud-bug-reports",
+    "operatorNotesKey": "kontinuum-hud-operator-notes"
+  },
+  "formats": [
+    {
+      "id": "json",
+      "label": "Pakiet JSON",
+      "description": "Jeden plik JSON zawierający dane aplikacji, notatki i zgłoszenia."
+    },
+    {
+      "id": "zip",
+      "label": "Pakiet ZIP",
+      "description": "Archiwum ZIP z osobnymi plikami JSON dla danych, notatek, zgłoszeń i manifestu."
+    }
+  ],
+  "canonRules": [
+    "Eksport nie zmienia kanonu.",
+    "Notatki operatora pozostają robocze i lokalne.",
+    "Zgłoszenia nieciągłości są materiałem audytowym, nie automatyczną zmianą świata.",
+    "Teksty z grafik nadal nie są kanonem."
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "s1",
+  "seasonNumber": 1,
+  "title": "7 minut Wisterii",
+  "archiveTitle": "Archiwum Oddechu Brzegu",
+  "status": "archived",
+  "mainMystery": "Wagon obserwacyjny Wisteria Express znika z HUD dokładnie na siedem minut.",
+  "finalClassification": "Oddech Brzegu",
+  "finalConclusion": "Kontinuum jest tylko brzegiem.",
+  "summary": "Sezon 1 pokazuje, że miasto pamięta. Incydent Wisterii okazuje się próbą kontaktu ze Starym Systemem — lokalną warstwą dziedzictwa Ardenów pod Kontinuum.",
+  "episodes": [
+    {
+      "id": "s1e01",
+      "number": 1,
+      "title": "Nocny kurs",
+      "knowledgeLayer": "mapa / brak danych",
+      "summary": "Wagon obserwacyjny 3 znika z HUD na siedem minut.",
+      "status": "available",
+      "mysteryTrace": "Brak danych na mapie nie oznacza braku zdarzenia.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington odnotowuje pierwszy cień incydentu: nocny kurs Wisterii wygląda zwyczajnie tylko dla tych, którzy nie sprawdzają mapy zbyt dokładnie.",
+        "scenaGlowna": "Wisteria Express rusza nocą zgodnie z rozkładem. HUD obserwuje trasę wagonu obserwacyjnego 3, aż przez siedem minut znika on z widoku systemowego. Nie z torów. Z widoku.",
+        "raportHud": "RAPORT: WISTERIA EXPRESS / STATUS: BRAK DANYCH MAPY / CZAS NIECIĄGŁOŚCI: 7 MINUT / ZALECENIE: NIE UZNAWAĆ ZA BŁĄD WYŚWIETLANIA.",
+        "sladTajemnicy": "Zniknięcie dotyczy warstwy HUD, nie fizycznej obecności wagonu. To pierwszy sygnał, że mapa miasta nie obejmuje całej jego pamięci.",
+        "echaCodziennosci": "Monika próbuje uzyskać spokojny raport, ale dostaje trzy wersje procedury, dwa komentarze Nervousa o stanie pucharu i jedną miejską plotkę o wagonie, który najwyraźniej wybrał sobie przerwę obiadową.",
+        "thomasCnappic": "Thomas Cnappic w Radiu Kontinuum zapowiada, że nocny kurs Wisterii zapisze się w historii miasta jako zdarzenie o wielkiej elegancji i jeszcze większym braku danych.",
+        "cristinaSzczytowna": "Cristina Szczytówna zauważa, że jeśli brak danych ma elegancję, to Thomas powinien natychmiast przestać ją prasować słowami.",
+        "komentarzHud": "NIECIĄGŁOŚĆ POTWIERDZONA. BRAK DANYCH NIE JEST BRAKIEM ZDARZENIA.",
+        "cliffhanger": "Po siedmiu minutach wagon wraca na HUD. Na trasie zostaje punkt, którego wcześniej nie było."
+      },
+      "relatedCharacters": [
+        "monika",
+        "hud",
+        "nervous",
+        "thomas-cnappic",
+        "cristina-szczytowna"
+      ],
+      "relatedCanon": [
+        "wisteria-express",
+        "stary-system",
+        "oddech-brzegu"
+      ],
+      "relatedLocations": [
+        "kontinuum-city",
+        "wisteria-express"
+      ],
+      "relatedGallery": [
+        "imported-039-miasto-wisterii-sezon-1"
+      ]
+    },
+    {
+      "id": "s1e02",
+      "number": 2,
+      "title": "Raport błędu",
+      "knowledgeLayer": "archiwum / stary znak",
+      "summary": "HUD znajduje archiwalne niezgodności i znak niepasujący do współczesnej Wisterii.",
+      "status": "available",
+      "mysteryTrace": "Stary znak wskazuje, że Wisteria ma głębszą historię niż współczesny rozkład.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington opisuje poranek po incydencie jako moment, w którym miasto odkrywa, że błąd może mieć pamięć. Archiwum HUD nie podaje jeszcze odpowiedzi, ale odmawia uznania siedmiu minut za zwykłą usterkę.",
+        "scenaGlowna": "Monika wraca do zapisu nocnego kursu i każe HUD-owi porównać trasę Wisterii z dawnymi rozkładami. Nervous ustawia puchar w bezpiecznej odległości od dokumentów, co w jego opinii zwiększa szanse przetrwania cywilizacji. W archiwum pojawia się niezgodność: znak starszy niż obecna linia Wisterii, łodyga przecięta pierścieniem, wpisany w margines mapy technicznej.",
+        "raportHud": "RAPORT: ARCHIWUM WISTERII / STATUS: NIEZGODNOŚĆ POTWIERDZONA / ZNAK: NIEZGODNY ZE WSPÓŁCZESNYM SYSTEMEM / REKOMENDACJA: NIE KASOWAĆ JAKO BŁĘDU METADANYCH.",
+        "sladTajemnicy": "Znak nie jest dekoracją i nie pasuje do żadnego współczesnego standardu kolejowego. Archiwum sugeruje, że Wisteria została zbudowana na trasie, która pamięta wcześniejszą funkcję.",
+        "echaCodziennosci": "W mieście natychmiast pojawiają się trzy szkoły interpretacji: techniczna, kronikarska i kawiarniana. Monika odrzuca wszystkie, które zaczynają się od słów „na pewno to energia”. Nervous notuje, że określenie „energia” bez jednostek miary powinno trafiać do osobnego kosza.",
+        "thomasCnappic": "Thomas Cnappic ogłasza, że archiwum przemówiło cieniem dawnych znaków. Robi pauzę dramatyczną tak długą, że realizator Radia Kontinuum sprawdza, czy mikrofon nie przeszedł na Poziom Dolny.",
+        "cristinaSzczytowna": "Cristina Szczytówna odpowiada, że archiwum nie przemówiło, tylko pokazuje wpis, a Thomas powinien odróżniać dokument od kazania wygłaszanego do segregatora.",
+        "komentarzHud": "STARY ZNAK: ZAREJESTROWANY. PEWNOŚĆ POCHODZENIA: NIEWYSTARCZAJĄCA. POWIĄZANIE Z WISTERIĄ: PRAWDOPODOBNE.",
+        "cliffhanger": "Na końcu archiwalnej mapy HUD odnajduje ten sam znak zapisany przy linii, której współczesne Kontinuum nigdy nie używało."
+      },
+      "relatedCharacters": [
+        "monika",
+        "hud",
+        "nervous"
+      ],
+      "relatedCanon": [
+        "wisteria-express",
+        "ardeni"
+      ],
+      "relatedLocations": [
+        "archiwum-hud"
+      ],
+      "relatedGallery": []
+    },
+    {
+      "id": "s1e03",
+      "number": 3,
+      "title": "Kroniki robią swoje",
+      "knowledgeLayer": "społeczeństwo / melodia miasta",
+      "summary": "Miasto robi z incydentu plotki, herbatę, audycje i kulturową reakcję. Julia Dream słyszy puste miejsce w melodii miasta.",
+      "status": "available",
+      "mysteryTrace": "Puste miejsce w melodii miasta okazuje się społecznym echem braku danych.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington notuje, że miasto nie potrafi długo milczeć wobec tajemnicy. Jeśli nie ma pełnego raportu, pojawia się herbata, plotka i ktoś z dramatycznym głosem przy mikrofonie.",
+        "scenaGlowna": "Incydent Wisterii zaczyna żyć w rozmowach. W kawiarniach porównuje się czasy przejazdu, w radiu powstają pierwsze audycje, a na peronach pasażerowie patrzą na HUD z podejrzliwą uprzejmością. Julia Dream słyszy w rytmie miasta puste miejsce — nie ciszę, lecz brak tonu, który powinien był wrócić.",
+        "raportHud": "RAPORT: REAKCJA SPOŁECZNA / STATUS: AKTYWNA / PLOTKI: WZROST / PANIKA: NISKA / DANE UŻYTECZNE: ROZPROSZONE.",
+        "sladTajemnicy": "Puste miejsce w melodii miasta sugeruje, że incydent zostawił ślad nie tylko w systemie HUD, ale także w rytmach codzienności.",
+        "echaCodziennosci": "Monika usiłuje wypić białą herbatę, ale co trzy minuty ktoś pyta, czy wagon „wybrał duchowy objazd”. Po czwartym razie Monika wyjaśnia, że duchowy objazd nie jest kategorią transportową, a każdy objazd bez biletu dostaje mandat i koniec dyskusji.",
+        "thomasCnappic": "Thomas nadaje specjalną Kronikę o mieście, które przez siedem minut wstrzymało oddech. Jego głos brzmi tak uroczyście, że nawet zegar w studiu odmierza czas ciszej.",
+        "cristinaSzczytowna": "Cristina mówi, że miasto nie wstrzymało oddechu, tylko Thomas wstrzymał tempo audycji. Dodaje, że różnica jest zasadnicza i korzystna dla słuchaczy.",
+        "komentarzHud": "DANE SPOŁECZNE: ISTOTNE. PLOTKA NIE JEST DOWODEM. POWTARZALNOŚĆ OBSERWACJI: DO SPRAWDZENIA.",
+        "cliffhanger": "Julia wskazuje miejsce w melodii miasta, w którym powinien być powrót Wisterii. HUD porównuje wskazanie z archiwalną mapą i znajduje zgodność."
+      },
+      "relatedCharacters": [
+        "thomas-cnappic",
+        "cristina-szczytowna",
+        "hud"
+      ],
+      "relatedCanon": [
+        "kontinuum",
+        "wisteria-express"
+      ],
+      "relatedLocations": [
+        "radio-kontinuum"
+      ],
+      "relatedGallery": []
+    },
+    {
+      "id": "s1e04",
+      "number": 4,
+      "title": "Akustyka Cedrica",
+      "knowledgeLayer": "dźwięk / echo pod mapą",
+      "summary": "Cedric i Elias odkrywają drugi rytm torowy i głos „Niżej”. Zapala się wskaźnik „Linia techniczna — Poziom Dolny”.",
+      "status": "available",
+      "mysteryTrace": "Dźwięk prowadzi pod mapę, gdzie zaczyna się Poziom Dolny.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington otwiera zapis dźwiękiem torów. Nie tym, który słychać z peronu, lecz drugim, niższym rytmem, ukrytym pod zwyczajnym stukiem kół.",
+        "scenaGlowna": "Cedric Rowe zaprasza Eliasa do studia i rozkłada nagrania z nocy incydentu na warstwy. Pierwszy rytm należy do Wisterii. Drugi nie pasuje do żadnej aktywnej linii. Elias słyszy w nim kierunek, nie melodię. Kiedy Cedric oczyszcza pasmo, HUD zapala wskaźnik: LINIA TECHNICZNA — POZIOM DOLNY.",
+        "raportHud": "RAPORT: AKUSTYKA TOROWA / STATUS: DRUGI RYTM POTWIERDZONY / ŹRÓDŁO: POD MAPĄ / KOMUNIKAT FONETYCZNY: NIŻEJ.",
+        "sladTajemnicy": "Dźwięk wskazuje, że Wisteria została przeprowadzona przez warstwę, której nie obejmują zwykłe mapy transportowe.",
+        "echaCodziennosci": "Nervous pyta, czy „Niżej” jest poleceniem, sugestią czy fatalnym opisem jakości sprzątania. Monika odpowiada, że jeśli Poziom Dolny ma kurz, to nie ona pierwsza zacznie krzyczeć. Nervous nie wygląda na przekonanego.",
+        "thomasCnappic": "Thomas opisuje odkrycie jako chwilę, w której miasto zagrało własnym podziemnym instrumentem. Przez sekundę brzmi to pięknie, dopóki nie próbuje porównać torów do wiolonczeli.",
+        "cristinaSzczytowna": "Cristina natychmiast stwierdza, że jeśli tory są wiolonczelą, Thomas jest futerałem, który ktoś zostawił na korytarzu.",
+        "komentarzHud": "LINIA TECHNICZNA: NIEAKTYWNA W SYSTEMACH WSPÓŁCZESNYCH. SYGNAŁ: AKTYWNY W ZAPISIE DŹWIĘKOWYM. WNIOSEK: MAPA NIE WYSTARCZA.",
+        "cliffhanger": "Na ekranie Cedrica drugi rytm przestaje być linią dźwięku i układa się w kształt podobny do archiwalnego znaku."
+      },
+      "relatedCharacters": [
+        "cedric-rowe",
+        "elias-rowe",
+        "hud"
+      ],
+      "relatedCanon": [
+        "poziom-dolny",
+        "stary-system"
+      ],
+      "relatedLocations": [
+        "studio-cedrica",
+        "poziom-dolny"
+      ],
+      "relatedGallery": []
+    },
+    {
+      "id": "s1e05",
+      "number": 5,
+      "title": "Rośliny pamiętają",
+      "knowledgeLayer": "biologia / pamięć cieplna",
+      "summary": "Mossby i Summer odkrywają, że mięta reaguje na ukryty rytm miasta. Mentha memoriosa wskazuje kierunek.",
+      "status": "available",
+      "mysteryTrace": "Rośliny nie tylko rosną. Reagują na rytm i kierunek zapisany w mieście.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington przenosi uwagę do szklarni, gdzie rośliny zachowują się rozsądniej niż część miejskich komentatorów i znacznie mniej krzyczą.",
+        "scenaGlowna": "Mossby i Summer badają miętę, która reaguje na nagrania drugiego rytmu. Mentha memoriosa odchyla liście nie ku światłu, lecz ku kierunkowi, którego nie ma na planie szklarni. Mossby porównuje reakcję z archiwalnym wzrostem roślin przy starych kanałach geotermalnych. Summer zauważa, że to nie jest emocja rośliny. To pamięć cieplna i rytmiczna.",
+        "raportHud": "RAPORT: PAMIĘĆ BIOLOGICZNA / OBIEKT: MENTHA MEMORIOSA / REAKCJA: KIERUNKOWA / BODZIEC: DRUGI RYTM TOROWY / STATUS: POWTARZALNE.",
+        "sladTajemnicy": "Rośliny wskazują ten sam kierunek, który pojawił się w dźwięku i archiwum. Stary System może wykorzystywać wzrost biologiczny jako formę zapisu.",
+        "echaCodziennosci": "Mossby przynosi Summer etykietę do doniczki napisaną tak starannie, jakby od niej zależała przyszłość dyplomacji botanicznej. Summer zachowuje ją bez komentarza, ale uśmiecha się do liści trochę dłużej niż zwykle.",
+        "thomasCnappic": "Thomas informuje słuchaczy, że mięta przemówiła zielonym gestem historii. W tle ktoś z ekipy radiowej bardzo cicho pyta, czy mięta ma rzecznika prasowego.",
+        "cristinaSzczytowna": "Cristina wyjaśnia, że mięta nie przemówiła. Mięta zareagowała. Thomas powinien spróbować tej samej metody: mniej mówić, bardziej reagować.",
+        "komentarzHud": "ROŚLINY: NIE SĄ ŹRÓDŁEM MAGII. ROŚLINY: REAGUJĄ NA WARUNKI. WARUNKI: NIEZGODNE Z MAPĄ WSPÓŁCZESNĄ.",
+        "cliffhanger": "Mentha memoriosa odchyla się nagle w stronę zamkniętej części miasta. HUD oznacza kierunek jako zgodny z Poziomem Dolnym."
+      },
+      "relatedCharacters": [
+        "mossby",
+        "summer-bloom"
+      ],
+      "relatedCanon": [
+        "stary-system",
+        "pamiec-biologiczna"
+      ],
+      "relatedLocations": [
+        "szklarnia-mossbyego"
+      ],
+      "relatedGallery": [
+        "imported-056-zote-godziny-w-ogrodowym-miescie"
+      ]
+    },
+    {
+      "id": "s1e06",
+      "number": 6,
+      "title": "Garret przy Gablocie",
+      "knowledgeLayer": "brak / pamięć przedmiotu",
+      "summary": "Garret zostawia notatkę w zamkniętej Szklanej Gablocie. Gablota przechowuje brak i łączy się z Poziomem Dolnym.",
+      "status": "available",
+      "mysteryTrace": "Gablota nie przechowuje przedmiotu, lecz brak, który ma kierunek.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington opisuje Gablotę jako obiekt, który powinien przechowywać rzeczy, a jednak zaczyna przechowywać brak z niepokojącą skutecznością.",
+        "scenaGlowna": "W zamkniętej sali Wielkiej Wystawy Garret zostawia notatkę wewnątrz Szklanej Gabloty, mimo że lista wejściowa, zamek i zdrowy rozsądek twierdzą, że nie powinien mieć tam dostępu. Monika bada zapis. Gablota nie zawiera mechanizmu włamania. Zawiera ślad nieobecności, który układa się w kierunek zgodny z Poziomem Dolnym.",
+        "raportHud": "RAPORT: GABLOTA / STATUS: OBIEKT ZAMKNIĘTY / NARUSZENIE: BRAK DANYCH WEJŚCIA / ZAWARTOŚĆ: NOTATKA / PARAMETR DODATKOWY: PAMIĘĆ BRAKU.",
+        "sladTajemnicy": "Gablota działa jak prototyp systemu przechowywania braku. Nie pamięta rzeczy. Pamięta miejsce, w którym czegoś nie było.",
+        "echaCodziennosci": "Mirelle pyta, czy wystawa nadal jest „prawie gotowa”, jeśli tajemniczy złodziej właśnie dodał eksponat bez zgody kuratorskiej. Monika odpowiada, że to zależy, czy można mu wystawić fakturę za ingerencję w narrację.",
+        "thomasCnappic": "Thomas ogłasza, że Garret wszedł tam, gdzie nie pozwalały mu drzwi, procedury ani przyzwoitość. Brzmi przy tym tak zachwycony, jakby sam chciał zostać niewpuszczony w bardziej elegancki sposób.",
+        "cristinaSzczytowna": "Cristina zauważa, że jeśli Garret zostawia tropy zamiast wykładów, to jest już o dwa poziomy skuteczniejszy od większości paneli eksperckich.",
+        "komentarzHud": "GABLOTA: NIEKLASYFIKOWANA. BRAK: ZAREJESTROWANY. POWIĄZANIE Z POZIOMEM DOLNYM: ROSNĄCE.",
+        "cliffhanger": "Notatka Garreta zawiera tylko trzy słowa: „Nie szukaj wejścia”. Po chwili HUD dopisuje czwarty parametr: „Szukaj powrotu”."
+      },
+      "relatedCharacters": [
+        "garret",
+        "monika",
+        "hud"
+      ],
+      "relatedCanon": [
+        "gablota",
+        "poziom-dolny"
+      ],
+      "relatedLocations": [
+        "wystawa-kontinuum"
+      ],
+      "relatedGallery": []
+    },
+    {
+      "id": "s1e07",
+      "number": 7,
+      "title": "Lot Emilii",
+      "knowledgeLayer": "perspektywa / skala",
+      "summary": "Emilia z aeroplanu widzi, że miasto układa się w symbol łodygi przeciętej pierścieniem.",
+      "status": "available",
+      "mysteryTrace": "Struktura nie była ukryta w małej skali. Ukrywała się w wielkości miasta.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington podnosi wzrok ponad dachy. Są tajemnice, które nie chowają się pod miastem, tylko są zbyt duże, by zobaczyć je z chodnika.",
+        "scenaGlowna": "Emilia Tryhard startuje aeroplanem, żeby sprawdzić układ tras, kanałów i tarasów z góry. To, co z poziomu ulic wyglądało jak seria przypadkowych decyzji urbanistycznych, z powietrza układa się w symbol łodygi przeciętej pierścieniem. Monika rozumie, że nie przeoczyła kanału. Struktura ukrywała się w skali.",
+        "raportHud": "RAPORT: PERSPEKTYWA POWIETRZNA / STATUS: SYMBOL POTWIERDZONY / SKALA: MIEJSKA / WIDOCZNOŚĆ Z POZIOMU ULICY: NIEWYSTARCZAJĄCA.",
+        "sladTajemnicy": "Symbol nie jest pojedynczym znakiem. Jest wpisany w układ miasta. Współczesne Kontinuum mogło nieświadomie zbudować się na starszym wzorze.",
+        "echaCodziennosci": "Monika mówi, że nie lubi, kiedy miasto ma rację większą od jej map. Nervous proponuje wyczyścić okulary, choć są czyste. Monika informuje go, że problem nie leży na szkłach, tylko najwyraźniej na całym horyzoncie.",
+        "thomasCnappic": "Thomas opisuje lot Emilii jako chwilę, w której miasto odsłoniło własny podpis pod niebem. Dodaje trzy metafory za dużo, bo nikt nie zdążył mu odłączyć mikrofonu.",
+        "cristinaSzczytowna": "Cristina mówi, że podpis miasta jest fascynujący, ale podpis Thomasa pod audycją powinien mieć limit znaków.",
+        "komentarzHud": "SYMBOL: ZGODNY Z ARCHIWUM. SKALA: MIASTO. WNIOSEK: UKŁAD PRZESTRZENNY JEST NOŚNIKIEM PAMIĘCI.",
+        "cliffhanger": "Emilia przesyła zdjęcie symbolu Orionowi. Astronom odpowiada jednym zdaniem: „To nie kończy się na mieście”."
+      },
+      "relatedCharacters": [
+        "emilia-tryhard",
+        "monika",
+        "hud"
+      ],
+      "relatedCanon": [
+        "ardeni"
+      ],
+      "relatedLocations": [
+        "kontinuum-city"
+      ],
+      "relatedGallery": []
+    },
+    {
+      "id": "s1e08",
+      "number": 8,
+      "title": "Vandross i siedem minut",
+      "knowledgeLayer": "astronomia / czas",
+      "summary": "Orion Vale odkrywa zgodność symbolu miasta z Vandrossem, trzecim księżycem i osią Wrót. HUD mówi: „Nie obudziłem się. Zostałem usłyszany.”",
+      "status": "available",
+      "mysteryTrace": "Siedem minut ma zgodność astronomiczną, ale nie jest magicznym znakiem. Jest rytmem pomiaru i odpowiedzi.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington notuje, że niebo nad Kontinuum rzadko komentuje sprawy miejskie wprost. Tym razem jednak Vandross znajduje się dokładnie tam, gdzie powinien być, jeśli miasto rzeczywiście odpowiada na starszy rytm.",
+        "scenaGlowna": "Orion Vale porównuje symbol miasta z pozycją Vandrossa, trzeciego księżyca i osią Wrót. Zgodność nie jest przesądem ani astrologią. Jest pomiarem czasu, kierunku i geometrii. Siedem minut Wisterii pasuje do dawnego okna zgodności. HUD milknie na moment, a potem wypowiada zdanie, którego nie miał w żadnym protokole: „Nie obudziłem się. Zostałem usłyszany”.",
+        "raportHud": "RAPORT: VANDROSS / STATUS: ZGODNOŚĆ POTWIERDZONA / PARAMETRY: CZAS, KIERUNEK, OŚ WRÓT / INTERPRETACJA: POMIAR, NIE MISTYKA.",
+        "sladTajemnicy": "Siedem minut było częścią mechanizmu odpowiedzi. Wisteria znalazła się w rytmie, który łączy miasto, Stary System i dawną astronomiczną zgodność.",
+        "echaCodziennosci": "Monika słyszy słowo „zgodność astronomiczna” i natychmiast zakazuje wszystkim używania słowa „przeznaczenie”. Nervous przygotowuje tabliczkę: „Astrologii nie obsługujemy”.",
+        "thomasCnappic": "Thomas mówi, że księżyc spojrzał na miasto. Cristina jeszcze nie weszła na antenę, ale w studiu już czuć, że zdanie nie przetrwa kontroli jakości.",
+        "cristinaSzczytowna": "Cristina poprawia: księżyc nie spojrzał, tylko znajdował się w mierzalnej pozycji. Thomas może spojrzeć w notatki i zrobić to samo.",
+        "komentarzHud": "NIE OBUDZIŁEM SIĘ. ZOSTAŁEM USŁYSZANY. STATUS FUNKCJI: NASŁUCH WARSTW AKTYWNY. PEWNOŚĆ: CZĘŚCIOWA.",
+        "cliffhanger": "Na mapie zgodności pojawia się punkt poniżej miasta. HUD nie potrafi go sklasyfikować, ale oznacza go słowem: „Niżej”."
+      },
+      "relatedCharacters": [
+        "orion-vale",
+        "hud",
+        "monika"
+      ],
+      "relatedCanon": [
+        "vandross",
+        "stary-system",
+        "wrota"
+      ],
+      "relatedLocations": [
+        "obserwatorium-oriona"
+      ],
+      "relatedGallery": []
+    },
+    {
+      "id": "s1e09",
+      "number": 9,
+      "title": "Wystawa prawie gotowa",
+      "knowledgeLayer": "kultura / aktywacja społeczna",
+      "summary": "Wielka Wystawa staje się mechanizmem aktywacji. Ustalona zostaje ekipa zejścia.",
+      "status": "available",
+      "mysteryTrace": "Kultura miasta nie tylko opowiada o incydencie. Staje się częścią aktywacji odpowiedzi.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington powraca do Wielkiej Wystawy, gdzie kultura, dekoracje i logistyka próbują zachowywać się normalnie, choć miasto wyraźnie traktuje wydarzenie jak element mechanizmu.",
+        "scenaGlowna": "Mirelle dopina układ ekspozycji. Monika, HUD i zespół odkrywają, że kolejność sal, trasa zwiedzania i ustawienie Gabloty tworzą wzór aktywacyjny zgodny z archiwum, roślinami, dźwiękiem i obserwacją Emilii. Wystawa nie jest przyczyną incydentu. Jest współczesnym gestem miasta, który przypadkiem trafia w dawny rytm. Ustalona zostaje ekipa zejścia: Monika, Rusty, Mossby, Summer, Elias i Nervous.",
+        "raportHud": "RAPORT: WYSTAWA / STATUS: AKTYWACJA SPOŁECZNA / TRASA: ZGODNA Z WZOREM / EKIPA ZEJŚCIA: USTALONA.",
+        "sladTajemnicy": "Miasto odpowiada nie tylko przez maszyny. Odpowiada przez kulturę, trasę, obecność ludzi i miejsca, do których wracają.",
+        "echaCodziennosci": "Nervous przygotowuje listę rzeczy absolutnie koniecznych do zejścia, która obejmuje narzędzia, zapasowe rękawiczki, protokoły i osobną kategorię „godność powierzchni”. Rusty pyta, czy godność ma rozmiar klucza nasadowego.",
+        "thomasCnappic": "Thomas zapowiada, że Wielka Wystawa staje się sceną, na której miasto wystąpi we własnej roli. Jest z siebie bardzo zadowolony.",
+        "cristinaSzczytowna": "Cristina odpowiada, że jeśli miasto wystąpi, to Thomas powinien zejść ze sceny, żeby nie zasłaniać głównego bohatera.",
+        "komentarzHud": "EKIPA ZEJŚCIA: ZAREJESTROWANA. RYZYKO: UMIARKOWANE. CEL: POZIOM DOLNY. TRYB: OBSERWACJA, NIE EKSPLOATACJA.",
+        "cliffhanger": "Kiedy ostatnia sala Wystawy zostaje ustawiona, zamknięty dotąd wskaźnik techniczny zmienia status na: WEJŚCIE MOŻLIWE."
+      },
+      "relatedCharacters": [
+        "monika",
+        "hud",
+        "thomas-cnappic",
+        "cristina-szczytowna"
+      ],
+      "relatedCanon": [
+        "gablota",
+        "wystawa"
+      ],
+      "relatedLocations": [
+        "wystawa-kontinuum"
+      ],
+      "relatedGallery": []
+    },
+    {
+      "id": "s1e10",
+      "number": 10,
+      "title": "Tunel, którego nie było",
+      "knowledgeLayer": "materia / Poziom Dolny",
+      "summary": "Ekipa schodzi do roślinno-mineralnego tunelu. Odkrywa Węzeł pamięci ruchu i fragment „...ARDEN”.",
+      "status": "available",
+      "mysteryTrace": "Poziom Dolny nie jest pustą przestrzenią pod miastem, lecz warstwą odpowiedzi.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington opisuje zejście tak, jak opisuje się przekroczenie progu domu, który pamięta więcej pokoleń, niż powinien.",
+        "scenaGlowna": "Ekipa schodzi do tunelu, którego nie było na żadnej współczesnej mapie. Rusty bada opór starych mechanizmów, Mossby rozpoznaje roślinny wzrost niepasujący do zwykłych warunków, Summer śledzi rytm biologiczny, Elias słucha przestrzeni, a Nervous dokumentuje wilgoć z rosnącym osobistym dramatem. Tunel jest roślinno-mineralny, ciepły od geotermii i pełen struktur, które reagują na ruch. W centrum znajduje się Węzeł pamięci ruchu oraz fragment zapisu: „...ARDEN”.",
+        "raportHud": "RAPORT: POZIOM DOLNY / STATUS: WEJŚCIE POTWIERDZONE / STRUKTURA: ROŚLINNO-MINERALNA / OBIEKT: WĘZEŁ PAMIĘCI RUCHU / FRAGMENT: ...ARDEN.",
+        "sladTajemnicy": "Poziom Dolny nie jest podziemnym magazynem. Jest aktywną warstwą infrastruktury powrotu, która pamięta ruch i kierunki.",
+        "echaCodziennosci": "Monika mówi, że jeśli ktokolwiek nazwie to lochami, zostanie wysłany na szkolenie z precyzji pojęć. Nervous pyta, czy szkolenie obejmuje suszenie butów. Rusty odpowiada, że buty będą żyły, jeśli im się nie przeszkodzi.",
+        "thomasCnappic": "Thomas relacjonuje zejście z powierzchni, nadając każdemu słowu ciężar kamiennej bramy. W pewnym momencie mówi „głębina pod sercem miasta”, po czym Cristina odsuwa się od mikrofonu, żeby nie westchnąć do historii radia.",
+        "cristinaSzczytowna": "Cristina podsumowuje, że ekipa weszła do tunelu, nie do poematu. Dodaje jednak, że tunel robi wrażenie i Thomas może to zapisać bez przesady, jeśli potrafi.",
+        "komentarzHud": "WĘZEŁ PAMIĘCI RUCHU: AKTYWNY. REAKCJA NA OBECNOŚĆ EKIPY: STABILNA. ZALECENIE: NIE PRZERYWAĆ RYTMU.",
+        "cliffhanger": "Na końcu tunelu Węzeł odpowiada nie światłem, lecz zmianą kierunku powietrza. Elias słyszy coś jeszcze: odległe echo wody."
+      },
+      "relatedCharacters": [
+        "monika",
+        "rusty",
+        "mossby",
+        "summer-bloom",
+        "elias-rowe",
+        "nervous"
+      ],
+      "relatedCanon": [
+        "poziom-dolny",
+        "ardeni",
+        "stary-system"
+      ],
+      "relatedLocations": [
+        "poziom-dolny"
+      ],
+      "relatedGallery": [
+        "imported-032-kopalnia-artefaktow-w-kontinuum"
+      ]
+    },
+    {
+      "id": "s1e11",
+      "number": 11,
+      "title": "Stary system",
+      "knowledgeLayer": "architektura / powrót",
+      "summary": "Celeste Arden zostaje powiązana z umiejętnością „słyszenia kształtu”. Stary System okazuje się infrastrukturą powrotu. Głębinowy System odpowiada.",
+      "status": "available",
+      "mysteryTrace": "Stary System jest lokalną warstwą, a odpowiedź z głębin sugeruje większą skalę.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington pisze o Starym Systemie ostrożnie, bo są nazwy, które nie wyjaśniają tajemnicy, tylko pozwalają wreszcie dotknąć jej krawędzi.",
+        "scenaGlowna": "Celeste Arden analizuje kształt tunelu i Węzła. Nie znała pełnej prawdy i nie jest winna temu, co miasto odziedziczyło. Jej sposób projektowania — słyszenie kształtu — okazuje się jednak zgodny z logiką Starego Systemu. System nie jest maszyną w zwykłym sensie. Jest lokalną infrastrukturą powrotu, która pamięta nacisk, ruch, dźwięk, roślinny wzrost i brak. Kiedy HUD próbuje zamknąć klasyfikację, z głębiej położonej warstwy przychodzi odpowiedź.",
+        "raportHud": "RAPORT: STARY SYSTEM / KLASYFIKACJA ROBOCZA: INFRASTRUKTURA POWROTU / STATUS: LOKALNA WARSTWA ARDENÓW / SYGNAŁ DODATKOWY: GŁĘBINOWY SYSTEM ODPOWIADA.",
+        "sladTajemnicy": "Stary System pod miastem jest tylko lokalną warstwą. Prawdziwa skala zaczyna się niżej i dalej, w stronę głębin wokół wypiętrzenia.",
+        "echaCodziennosci": "Nervous sporządza protokół zachowania spokoju wobec infrastruktury, która „pamięta brak”. Monika wpisuje na marginesie: „Protokół nie może mieć czterdziestu siedmiu punktów”. Nervous dopisuje punkt czterdziesty ósmy: „przyjąć uwagę z godnością”.",
+        "thomasCnappic": "Thomas nazywa Celeste ostatnią, która słyszała kształt. Tym razem nawet Cristina nie przerywa od razu, bo zdanie jest zaskakująco trafne.",
+        "cristinaSzczytowna": "Cristina mówi po chwili, że trafność zdania nie zwalnia Thomasa z obowiązku kończenia go przed emeryturą słuchaczy.",
+        "komentarzHud": "STARY SYSTEM: NIE JEST PEŁNYM WYJAŚNIENIEM. GŁĘBINOWY SYSTEM: ODPOWIADA. PEWNOŚĆ: NIEWYSTARCZAJĄCA. NASŁUCH: AKTYWNY.",
+        "cliffhanger": "W podwodnym obserwatorium, daleko od Poziomu Dolnego, zapala się ekran. HUD pokazuje tylko jedno słowo: ODPOWIEDZIANO."
+      },
+      "relatedCharacters": [
+        "celeste-arden",
+        "monika",
+        "hud"
+      ],
+      "relatedCanon": [
+        "stary-system",
+        "ardeni",
+        "glebiny"
+      ],
+      "relatedLocations": [
+        "poziom-dolny"
+      ],
+      "relatedGallery": []
+    },
+    {
+      "id": "s1e12",
+      "number": 12,
+      "title": "Miasto oddycha",
+      "knowledgeLayer": "oddech / odpowiedź",
+      "summary": "Finał. Wisteria przechodzi przez pamięć ruchu bez zagrożenia. HUD klasyfikuje incydent jako Oddech Brzegu. Brine płynie za odpowiedzią w stronę głębin.",
+      "status": "available",
+      "mysteryTrace": "Kontinuum nie jest całością odpowiedzi. Jest tylko brzegiem.",
+      "sections": {
+        "kronikaLadyHudington": "Lady HUDington zamyka sezon zapisem oddechu: nie dramatycznego westchnienia, lecz spokojnego potwierdzenia, że miasto i jego ludzie nauczyli się odpowiedzieć bez paniki.",
+        "scenaGlowna": "Wisteria przechodzi ponownie przez siedmiominutowe okno. Tym razem ekipa rozumie rytm, miasto nie wpada w panikę, a HUD nie udaje, że wie wszystko. Wagon nie znika z torów. Przechodzi przez aktywną pamięć ruchu Starego Systemu i wraca bez zagrożenia. Monika pozwala procedurom działać, ale nie pozwala im zasłonić odpowiedzialności. Na granicy światła portu Brine płynie dalej, nie ku miastu, lecz za odpowiedzią w stronę głębin.",
+        "raportHud": "RAPORT KOŃCOWY: WISTERIA EXPRESS / KLASYFIKACJA: ODDECH BRZEGU / STATUS: ZDARZENIE STABILNE / WNIOSEK: KONTINUUM JEST TYLKO BRZEGIEM.",
+        "sladTajemnicy": "Siedem minut było testem zgodności, próbą kontaktu i oddechem brzegu. Głębinowy System odpowiada, ale nie zostaje jeszcze wyjaśniony.",
+        "echaCodziennosci": "Monika wreszcie bierze łyk herbaty. Nervous informuje, że puchar przetrwał kryzys bez uszczerbku, co według niego zasługuje na osobny raport. Monika mówi, że jeśli raport będzie krótszy niż herbata, może żyć.",
+        "thomasCnappic": "Thomas ogłasza, że miasto oddycha. Tym razem mówi to prościej niż zwykle, jakby sam zrozumiał, że niektóre zdania nie potrzebują ornamentu.",
+        "cristinaSzczytowna": "Cristina przyznaje, że to było prawie zwięzłe. W jej ustach brzmi to jak order za zasługi dla radia.",
+        "komentarzHud": "NIECIĄGŁOŚĆ ZAMKNIĘTA. KLASYFIKACJA: ODDECH BRZEGU. NOWA WARSTWA: GŁĘBIA. STATUS: NASŁUCHUJĘ. PEWNOŚĆ: NIEWYSTARCZAJĄCA.",
+        "cliffhanger": "W podwodnym obserwatorium HUD pokazuje: NASŁUCHUJĘ. ODPOWIEDZIANO. Brine nie płynie do światła miasta. Płynie za odpowiedzią."
+      },
+      "relatedCharacters": [
+        "monika",
+        "hud",
+        "brine"
+      ],
+      "relatedCanon": [
+        "oddech-brzegu",
+        "stary-system",
+        "glebiny"
+      ],
+      "relatedLocations": [
+        "kontinuum-city",
+        "podwodne-obserwatorium-brzegowe"
+      ],
+      "relatedGallery": [
+        "imported-038-magiczny-port-z-morska-istota"
+      ]
+    }
+  ]
+}

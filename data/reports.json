@@ -1,0 +1,118 @@
+[
+  {
+    "id": "report-wisteria-final",
+    "title": "Raport końcowy: Wisteria Express",
+    "type": "classification",
+    "level": "info",
+    "status": "archived",
+    "content": {
+      "target": "WISTERIA EXPRESS",
+      "classification": "ODDECH BRZEGU",
+      "certainty": "WYSTARCZAJĄCA DO ARCHIWIZACJI",
+      "summary": "Wisteria nie zniknęła fizycznie. Została przeprowadzona przez aktywną warstwę pamięci ruchu Starego Systemu."
+    }
+  },
+  {
+    "id": "report-depths-listening",
+    "title": "Raport: Warstwa głębinowa",
+    "type": "listening",
+    "level": "warning",
+    "status": "active",
+    "content": {
+      "target": "WARSTWA GŁĘBINOWA",
+      "classification": "NIEPEŁNA",
+      "certainty": "NIEWYSTARCZAJĄCA",
+      "lines": [
+        "NASŁUCHUJĘ.",
+        "ODPOWIEDZIANO.",
+        "ZALECENIE: NIE UZNAWAĆ ZA ZAKOŃCZONE."
+      ]
+    }
+  },
+  {
+    "id": "report-arden-canon-warning",
+    "title": "Ostrzeżenie kanonu: Ardeni",
+    "type": "warning",
+    "level": "critical",
+    "status": "active",
+    "content": {
+      "target": "ARDENI",
+      "classification": "ZASADA KANONU",
+      "certainty": "WYSOKA",
+      "lines": [
+        "ARDENI NIE SĄ MAGICZNI.",
+        "ARDENI NIE SĄ OKULTYSTYCZNI.",
+        "TECHNOLOGIA: RUCH / GEOTERMIA / ROŚLINY / MINERAŁY / AKUSTYKA / GŁĘBINY."
+      ]
+    }
+  },
+  {
+    "id": "report-character-separation",
+    "title": "Audyt postaci: Nervous / Cedric / Mossby",
+    "type": "audit",
+    "level": "info",
+    "status": "active",
+    "content": {
+      "target": "REJESTR POSTACI",
+      "classification": "ROZDZIELENIE FUNKCJI",
+      "certainty": "WYSOKA",
+      "lines": [
+        "NERVOUS: KAMERDYNER MONIKI / PROCEDURY / PORZĄDEK.",
+        "CEDRIC: AKUSTYKA / STUDIO / ANALIZA DŹWIĘKU.",
+        "MOSSBY: SZKLARNIA / ARCHIWUM / PAMIĘĆ BIOLOGICZNA."
+      ]
+    },
+    "relatedCharacters": [
+      "nervous",
+      "cedric-rowe",
+      "mossby"
+    ]
+  },
+  {
+    "id": "report-piza",
+    "title": "Kategoria: Piżą",
+    "type": "status",
+    "level": "unknown",
+    "status": "active",
+    "content": {
+      "target": "PIŻĄ",
+      "classification": "ODMOWA DOSTĘPU",
+      "certainty": "NIE DOTYCZY",
+      "lines": [
+        "KATEGORIA: PIŻĄ.",
+        "DEFINICJA: ODMOWA DOSTĘPU.",
+        "MONIKA NIE WYJAŚNIA."
+      ]
+    },
+    "relatedCanon": [
+      "piza"
+    ],
+    "relatedCharacters": [
+      "monika"
+    ]
+  },
+  {
+    "id": "report-content-audit-rc3",
+    "title": "Audyt treści pisanych: rc.3",
+    "type": "audit",
+    "level": "info",
+    "status": "archived",
+    "content": {
+      "target": "TREŚCI PISANE APLIKACJI",
+      "classification": "SPÓJNOŚĆ / KANON / BRAKUJĄCE SŁOWA",
+      "certainty": "WYSOKA",
+      "lines": [
+        "UZUPEŁNIONO BRAKUJĄCE HASŁA KANONU.",
+        "NAPRAWIONO MARTWE REFERENCJE DO GALERII.",
+        "OCZYSZCZONO TYTUŁY GRAFIK Z PRZYPADKOWEGO JĘZYKA MAGICZNEGO.",
+        "POTWIERDZONO: ARDENI NIE SĄ MAGICZNI, HUD NIE JEST WSZECHWIEDZĄCY, BRINE NIE MÓWI."
+      ]
+    },
+    "relatedCanon": [
+      "ardeni",
+      "hud",
+      "glebiny",
+      "piza"
+    ]
+  }
+]

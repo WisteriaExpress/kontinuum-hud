@@ -1,0 +1,79 @@
+{
+  "moduleId": "bug-reporting",
+  "moduleName": "Raport Nieciągłości HUD",
+  "enabled": true,
+  "intro": "Zgłoś nieciągłość techniczną, kanoniczną, tekstową albo wizualną. HUD przyjmie raport, ale nie obiecuje, że piżą zostanie wyjaśnione.",
+  "categories": [
+    {
+      "id": "technical",
+      "label": "Błąd techniczny"
+    },
+    {
+      "id": "content-typo",
+      "label": "Literówka / język"
+    },
+    {
+      "id": "canon-conflict",
+      "label": "Nieciągłość kanonu"
+    },
+    {
+      "id": "character-conflict",
+      "label": "Nieciągłość postaci"
+    },
+    {
+      "id": "episode-error",
+      "label": "Błąd odcinka"
+    },
+    {
+      "id": "asset-missing",
+      "label": "Brakujący materiał"
+    },
+    {
+      "id": "asset-wrong",
+      "label": "Błędny materiał"
+    },
+    {
+      "id": "ui-ux",
+      "label": "Problem z interfejsem"
+    },
+    {
+      "id": "accessibility",
+      "label": "Dostępność"
+    },
+    {
+      "id": "performance",
+      "label": "Wydajność"
+    },
+    {
+      "id": "piza",
+      "label": "Piżą"
+    }
+  ],
+  "priorities": [
+    {
+      "id": "low",
+      "label": "Niski"
+    },
+    {
+      "id": "medium",
+      "label": "Średni"
+    },
+    {
+      "id": "high",
+      "label": "Wysoki"
+    },
+    {
+      "id": "critical",
+      "label": "Krytyczny"
+    }
+  ],
+  "successMessages": {
+    "default": "RAPORT PRZYJĘTY. NIECIĄGŁOŚĆ OCZEKUJE NA AUDYT. DZIĘKUJEMY ZA ZACHOWANIE STRUKTURY MIASTA.",
+    "piza": "RAPORT PRZYJĘTY. KATEGORIA: PIŻĄ. DEFINICJA: ODMOWA DOSTĘPU. MONIKA ZOSTAŁA POINFORMOWANA SYMBOLICZNIE."
+  },
+  "storage": {
+    "v01Mode": "localStorage",
+    "localStorageKey": "kontinuum-hud-bug-reports",
+    "exportFormat": "json"
+  }
+}

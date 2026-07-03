@@ -1,0 +1,28 @@
+{
+  "id": "s2",
+  "seasonNumber": 2,
+  "title": "Głębiny",
+  "status": "teaser-active",
+  "tagline": "Kontinuum jest tylko brzegiem.",
+  "coreSentence": "Głębiny pamiętają dłużej.",
+  "openingSignal": [
+    "NASŁUCHUJĘ.",
+    "ODPOWIEDZIANO."
+  ],
+  "summary": "Po wydarzeniach Oddechu Brzegu HUD nasłuchuje głębin. Brine płynie za odpowiedzią. Wody wokół Kontinuum pokazują wzór, którego nie ma na żadnej mapie. Miasto odkrywa, że nie stoi nad głębią. Stoi na jej progu.",
+  "keyElements": [
+    "podwodne obserwatoria",
+    "głębinowe rowy wokół wypiętrzenia",
+    "kwarcowe i mineralne wychodnie",
+    "bioluminescencyjne sieci",
+    "Brine jako ważny świadek",
+    "Puszek i Okruszek",
+    "weterynarze i biolodzy morscy",
+    "jaracze dymowego ziela"
+  ],
+  "hudReport": {
+    "classification": "PAMIĘĆ GŁĘBI",
+    "status": "KONTAKT NIEZAKOŃCZONY",
+    "certainty": "NIEWYSTARCZAJĄCA"
+  }
+}
